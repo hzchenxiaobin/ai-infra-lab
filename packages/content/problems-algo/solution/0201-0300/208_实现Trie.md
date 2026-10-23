@@ -226,6 +226,6 @@ class Trie:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 211 | [添加与搜索单词](https://leetcode.cn/problems/design-add-and-search-words-data-structure/) | 字典树 + 通配符 |
-| 212 | [单词搜索 II](https://leetcode.cn/problems/word-search-ii/) | 字典树 + DFS |
-| 648 | [单词替换](https://leetcode.cn/problems/replace-words/) | 字典树前缀匹配 |
+| 211 | [添加与搜索单词](https://leetcode.cn/problems/design-add-and-search-words-data-structure/)（[题解](211_添加与搜索单词.md)） | 字典树 + 通配符 |
+| 212 | [单词搜索 II](https://leetcode.cn/problems/word-search-ii/)（[题解](212_单词搜索II.md)） | 字典树 + DFS |
+| 648 | [单词替换](https://leetcode.cn/problems/replace-words/)（[题解](../0601-0700/648_单词替换.md)） | 字典树前缀匹配 |

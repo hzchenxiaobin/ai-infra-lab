@@ -274,4 +274,4 @@ public:
 | 292 | [Nim 游戏](https://leetcode.cn/problems/nim-game/)（[题解](../0201-0300/292_Nim游戏.md)） | 单堆 Nim 且每次最多拿 3 颗的退化情形，结论 $n \bmod 4 \ne 0$，对照本题的多堆异或判据 |
 | 810 | [黑板异或游戏](https://leetcode.cn/problems/chalkboard-xor-game/)（[题解](../0801-0900/810_黑板异或游戏.md)） | 擦数使剩余异或为零则败，用「全局异或 + 奇偶性」不变量判定，同属异或博弈家族 |
 | 877 | [石子游戏](https://leetcode.cn/problems/stone-game/)（[题解](../0801-0900/877_石子游戏.md)） | 固定从两端取的博弈区间 DP + Minimax，与本题「能解析化就数学化」形成对照 |
-| 1025 | [除数博弈](https://leetcode.cn/problems/divisor-game/) | 选因数博弈，手推前几个值发现 $n \bmod 2$ 周期，同属「博弈找规律」家族 |
+| 1025 | [除数博弈](https://leetcode.cn/problems/divisor-game/)（[题解](../1001-1100/1025_除数博弈.md)） | 选因数博弈，手推前几个值发现 $n \bmod 2$ 周期，同属「博弈找规律」家族 |

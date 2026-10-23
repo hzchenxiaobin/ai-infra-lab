@@ -273,8 +273,8 @@ class Solution {
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 158 | [用 Read4 读取 N 个字符 II（多次调用）](https://leetcode.cn/problems/read-n-characters-given-read4-ii-call-multiple-times/) | 本题的多次调用版，把 `buf4` 升格为成员变量 + 缓存指针，处理跨调用的「多读暂存」，骨架相同只加一层持久化 |
-| 682 | [棒球比赛](https://leetcode.cn/problems/baseball-game/) | 另一类「按规则操作缓冲区」的模拟题，用栈记录历史得分，对照本题的「按 API 契约操作缓冲区」 |
-| 1700 | [无法吃午餐的学生数量](https://leetcode.cn/problems/number-of-students-unable-to-eat-lunch/) | 双队列模拟 + 提前退出判定，同属「模拟 + 边界条件触发停止」家族 |
-| 860 | [柠檬水找零](https://leetcode.cn/problems/lemonade-change/) | 贪心模拟 + 状态变量记录可用零钱，对照本题用 `total` 状态变量记录已读进度 |
-| 159 | [至多包含两个不同字符的最长子串](https://leetcode.cn/problems/longest-substring-with-at-most-two-distinct-characters/) | 滑动窗口「按需扩展/收缩」的边界控制，对照本题「按需拷贝/停止」的边界控制思维 |
+| 158 | [用 Read4 读取 N 个字符 II（多次调用）](https://leetcode.cn/problems/read-n-characters-given-read4-ii-call-multiple-times/)（[题解](158_用Read4读取N个字符II.md)） | 本题的多次调用版，把 `buf4` 升格为成员变量 + 缓存指针，处理跨调用的「多读暂存」，骨架相同只加一层持久化 |
+| 682 | [棒球比赛](https://leetcode.cn/problems/baseball-game/)（[题解](../0601-0700/682_棒球比赛.md)） | 另一类「按规则操作缓冲区」的模拟题，用栈记录历史得分，对照本题的「按 API 契约操作缓冲区」 |
+| 1700 | [无法吃午餐的学生数量](https://leetcode.cn/problems/number-of-students-unable-to-eat-lunch/)（[题解](../1601-1700/1700_无法吃午餐的学生数量.md)） | 双队列模拟 + 提前退出判定，同属「模拟 + 边界条件触发停止」家族 |
+| 860 | [柠檬水找零](https://leetcode.cn/problems/lemonade-change/)（[题解](../0801-0900/860_柠檬水找零.md)） | 贪心模拟 + 状态变量记录可用零钱，对照本题用 `total` 状态变量记录已读进度 |
+| 159 | [至多包含两个不同字符的最长子串](https://leetcode.cn/problems/longest-substring-with-at-most-two-distinct-characters/)（[题解](159_至多包含两个不同字符的最长子串.md)） | 滑动窗口「按需扩展/收缩」的边界控制，对照本题「按需拷贝/停止」的边界控制思维 |

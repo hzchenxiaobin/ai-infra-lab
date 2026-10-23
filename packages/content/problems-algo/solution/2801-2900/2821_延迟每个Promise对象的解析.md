@@ -290,8 +290,8 @@ return functions.map(fn => async (...args) => {
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 2621 | [睡眠函数](https://leetcode.cn/problems/sleep/) | 用 `setTimeout` 包成 `Promise`，`await` 后继续——是本题 `sleep` 函数的原型，定时器与异步语义一脉相承（[题解](../2601-2700/2621_睡眠函数.md)） |
-| 2637 | [有时间限制的 Promise 对象](https://leetcode.cn/problems/promise-time-limit/) | 给 Promise 加超时取消，超时则 reject——与本题「延迟 settle」对照，一者是延后传播、一者是提前截断，都需处理 resolve/reject 双路径（[题解](../2601-2700/2637_有时间限制的Promise对象.md)） |
-| 2715 | [执行可取消的延迟函数](https://leetcode.cn/problems/timeout-cancellation/) | `setTimeout` 句柄 + `clearTimeout` 闭包——同为「30 天 JS」闭包设计题，对照「定时器控制」的不同用法（[题解](../2701-2800/2715_执行可取消的延迟函数.md)） |
-| 2723 | [两个 Promise 对象相加](https://leetcode.cn/problems/add-two-promises/) | `Promise.all` 等待多个 Promise 后求和——与本题「每个 Promise 独立延迟」对比，一个聚合、一个各自延迟（[题解](../2701-2800/2723_两个Promise对象相加.md)） |
-| 2721 | [并行执行异步函数](https://leetcode.cn/problems/execute-asynchronous-functions-in-parallel/) | `Promise.all` 手写实现并行等待——与本题「每个 Promise 独立延迟」对比，一个聚合并发、一个各自延后，都需正确处理 resolve/reject 双路径（[题解](../2701-2800/2721_并行执行异步函数.md)） |
+| 2621 | [睡眠函数](https://leetcode.cn/problems/sleep/)（[题解](../2601-2700/2621_睡眠函数.md)） | 用 `setTimeout` 包成 `Promise`，`await` 后继续——是本题 `sleep` 函数的原型，定时器与异步语义一脉相承（[题解](../2601-2700/2621_睡眠函数.md)） |
+| 2637 | [有时间限制的 Promise 对象](https://leetcode.cn/problems/promise-time-limit/)（[题解](../2601-2700/2637_有时间限制的Promise对象.md)） | 给 Promise 加超时取消，超时则 reject——与本题「延迟 settle」对照，一者是延后传播、一者是提前截断，都需处理 resolve/reject 双路径（[题解](../2601-2700/2637_有时间限制的Promise对象.md)） |
+| 2715 | [执行可取消的延迟函数](https://leetcode.cn/problems/timeout-cancellation/)（[题解](../2701-2800/2715_执行可取消的延迟函数.md)） | `setTimeout` 句柄 + `clearTimeout` 闭包——同为「30 天 JS」闭包设计题，对照「定时器控制」的不同用法（[题解](../2701-2800/2715_执行可取消的延迟函数.md)） |
+| 2723 | [两个 Promise 对象相加](https://leetcode.cn/problems/add-two-promises/)（[题解](../2701-2800/2723_两个Promise对象相加.md)） | `Promise.all` 等待多个 Promise 后求和——与本题「每个 Promise 独立延迟」对比，一个聚合、一个各自延迟（[题解](../2701-2800/2723_两个Promise对象相加.md)） |
+| 2721 | [并行执行异步函数](https://leetcode.cn/problems/execute-asynchronous-functions-in-parallel/)（[题解](../2701-2800/2721_并行执行异步函数.md)） | `Promise.all` 手写实现并行等待——与本题「每个 Promise 独立延迟」对比，一个聚合并发、一个各自延后，都需正确处理 resolve/reject 双路径（[题解](../2701-2800/2721_并行执行异步函数.md)） |

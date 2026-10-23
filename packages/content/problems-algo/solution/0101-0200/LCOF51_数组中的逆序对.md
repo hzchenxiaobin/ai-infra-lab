@@ -284,6 +284,6 @@ class Solution {
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
 | 912 | [排序数组](https://leetcode.cn/problems/sort-an-array/)（[题解](../0901-1000/912_排序数组.md)） | 归并排序的母题，掌握 merge 模板后逆序对只需加一行计数 |
-| 315 | [计算右侧小于当前元素的个数](https://leetcode.cn/problems/count-of-smaller-numbers-after-self/) | 逆序对变体——返回每个位置右侧比它小的元素个数，树状数组 / 归并排序均可 |
-| 327 | [区间和的个数](https://leetcode.cn/problems/count-of-range-sum/) | 归并排序 + 前缀和统计区间个数，分治计数的进阶应用 |
-| 493 | [翻转对](https://leetcode.cn/problems/reverse-pairs/) | 逆序对的变体——统计 `nums[i] > 2 * nums[j]` 的对数，归并排序框架不变，合并时需额外双指针 |
+| 315 | [计算右侧小于当前元素的个数](https://leetcode.cn/problems/count-of-smaller-numbers-after-self/)（[题解](../0301-0400/315_计算右侧小于当前元素的个数.md)） | 逆序对变体——返回每个位置右侧比它小的元素个数，树状数组 / 归并排序均可 |
+| 327 | [区间和的个数](https://leetcode.cn/problems/count-of-range-sum/)（[题解](../0301-0400/327_区间和的个数.md)） | 归并排序 + 前缀和统计区间个数，分治计数的进阶应用 |
+| 493 | [翻转对](https://leetcode.cn/problems/reverse-pairs/)（[题解](../0401-0500/493_翻转对.md)） | 逆序对的变体——统计 `nums[i] > 2 * nums[j]` 的对数，归并排序框架不变，合并时需额外双指针 |

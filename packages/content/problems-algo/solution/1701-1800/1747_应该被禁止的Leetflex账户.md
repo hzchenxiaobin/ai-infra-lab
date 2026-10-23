@@ -290,8 +290,8 @@ def leetflex_banned_accounts(log_info: pd.DataFrame) -> pd.DataFrame:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 1454 | [活跃用户](https://leetcode.cn/problems/active-users/) | 自连接 + 登录日期区间判定活跃，对照本题「时间区间比较」的「日期连续」变体 |
-| 603 | [连续空余座位](https://leetcode.cn/problems/consecutive-available-seats/) | 自连接 + 相邻 ID 比较，巩固「同表双别名 + JOIN 配对」骨架 |
-| 1280 | [学生们参加各科测试的次数](https://leetcode.cn/problems/students-and-examinations/) | 自连接 + 分组计数，对照本题「自连接配对」的「分组聚合」场景 |
-| 197 | [上升的温度](https://leetcode.cn/problems/rising-temperature/) | 自连接 + 日期比较（`DATEDIFF`），自连接在时序数据上的应用 |
-| 175 | [组合两个表](https://leetcode.cn/problems/combine-two-tables/) | `JOIN` 基础入门题，对照本题理解「连接条件」的构造 |
+| 1454 | [活跃用户](https://leetcode.cn/problems/active-users/)（[题解](../1401-1500/1454_活跃用户.md)） | 自连接 + 登录日期区间判定活跃，对照本题「时间区间比较」的「日期连续」变体 |
+| 603 | [连续空余座位](https://leetcode.cn/problems/consecutive-available-seats/)（[题解](../0601-0700/603_连续空余座位.md)） | 自连接 + 相邻 ID 比较，巩固「同表双别名 + JOIN 配对」骨架 |
+| 1280 | [学生们参加各科测试的次数](https://leetcode.cn/problems/students-and-examinations/)（[题解](../1201-1300/1280_学生们参加各科测试的次数.md)） | 自连接 + 分组计数，对照本题「自连接配对」的「分组聚合」场景 |
+| 197 | [上升的温度](https://leetcode.cn/problems/rising-temperature/)（[题解](../0101-0200/197_上升的温度.md)） | 自连接 + 日期比较（`DATEDIFF`），自连接在时序数据上的应用 |
+| 175 | [组合两个表](https://leetcode.cn/problems/combine-two-tables/)（[题解](../0101-0200/175_组合两个表.md)） | `JOIN` 基础入门题，对照本题理解「连接条件」的构造 |

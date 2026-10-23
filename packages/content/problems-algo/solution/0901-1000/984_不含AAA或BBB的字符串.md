@@ -235,5 +235,5 @@ class Solution:
 |---|------|-------------|
 | 942 | [增减字符串匹配](https://leetcode.cn/problems/di-string-match/)（[题解](../0901-1000/942_增减字符串匹配.md)） | 同为贪心构造题，「留最大余量」思想，产出任意合法排列 |
 | 767 | [重构字符串](https://leetcode.cn/problems/reorganize-string/)（[题解](../0701-0800/767_重构字符串.md)） | 不允许相邻相同字符，贪心 + 大根堆按频率交替放置 |
-| 1405 | [最长快乐字符串](https://leetcode.cn/problems/longest-happy-string/) | 984 的三字符泛化版（a/b/c，不含三连），完全相同的贪心策略 |
-| 358 | [K 距离间隔重排字符串](https://leetcode.cn/problems/rearrange-string-k-distance-apart/) | 767 的泛化版，相同字符至少间隔 k 位，贪心 + 优先队列 |
+| 1405 | [最长快乐字符串](https://leetcode.cn/problems/longest-happy-string/)（[题解](../1401-1500/1405_最长快乐字符串.md)） | 984 的三字符泛化版（a/b/c，不含三连），完全相同的贪心策略 |
+| 358 | [K 距离间隔重排字符串](https://leetcode.cn/problems/rearrange-string-k-distance-apart/)（[题解](../0301-0400/358_K距离间隔重排字符串.md)） | 767 的泛化版，相同字符至少间隔 k 位，贪心 + 优先队列 |

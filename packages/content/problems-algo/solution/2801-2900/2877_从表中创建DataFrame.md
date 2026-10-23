@@ -216,8 +216,8 @@ def createDataframe(student_data: List[List[int]]) -> pd.DataFrame:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 2878 | [获取 DataFrame 的大小](https://leetcode.cn/problems/get-the-size-of-a-dataframe/) | `df.shape` 取行列数，构造之后的第一个「读属性」动作 |
-| 2879 | [显示前三行](https://leetcode.cn/problems/display-the-first-three-rows/) | `df.head(3)` 取前几行，与本题「保持前缀顺序」的约定衔接 |
-| 2880 | [数据选取](https://leetcode.cn/problems/select-data/) | 按列名与布尔掩码选子表，练习本题「列名必须贴对」之后的取数环节 |
-| 2881 | [创建新列](https://leetcode.cn/problems/create-a-new-column/) | `df['new'] = ...` 增列，构造 → 变形的下一步 |
-| 2885 | [重命名列](https://leetcode.cn/problems/rename-columns/) | `df.rename` 改列名——若本题漏传 `columns`，这就是事后补救的正道 |
+| 2878 | [获取 DataFrame 的大小](https://leetcode.cn/problems/get-the-size-of-a-dataframe/)（[题解](2878_获取DataFrame的大小.md)） | `df.shape` 取行列数，构造之后的第一个「读属性」动作 |
+| 2879 | [显示前三行](https://leetcode.cn/problems/display-the-first-three-rows/)（[题解](2879_显示前三行.md)） | `df.head(3)` 取前几行，与本题「保持前缀顺序」的约定衔接 |
+| 2880 | [数据选取](https://leetcode.cn/problems/select-data/)（[题解](2880_数据选取.md)） | 按列名与布尔掩码选子表，练习本题「列名必须贴对」之后的取数环节 |
+| 2881 | [创建新列](https://leetcode.cn/problems/create-a-new-column/)（[题解](2881_创建新列.md)） | `df['new'] = ...` 增列，构造 → 变形的下一步 |
+| 2885 | [重命名列](https://leetcode.cn/problems/rename-columns/)（[题解](2885_重命名列.md)） | `df.rename` 改列名——若本题漏传 `columns`，这就是事后补救的正道 |

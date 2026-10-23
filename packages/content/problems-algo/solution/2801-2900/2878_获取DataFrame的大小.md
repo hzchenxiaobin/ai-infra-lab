@@ -221,8 +221,8 @@ def getDataframeSize(players: pd.DataFrame) -> List[int]:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 2877 | [从表中创建 DataFrame](https://leetcode.cn/problems/create-a-dataframe-from-list/) | 上一题的 `pd.DataFrame(data, columns=...)` 构造，构造完用本题的 `.shape` 自查形状最稳妥 |
-| 2879 | [显示前三行](https://leetcode.cn/problems/display-the-first-three-rows/) | `df.head(3)` 按行截取，继续熟悉「行是主轴」的约定（`len(df)` 数行的原因） |
-| 2880 | [数据选取](https://leetcode.cn/problems/select-data/) | 按列名选子表，操作前后用 `.shape` 对比即可直观看到列数变化 |
-| 2885 | [重命名列](https://leetcode.cn/problems/rename-columns/) | 修改 `columns` 元数据而不动数据块——形状不变，正好印证 `shape` 读的是元数据 |
-| 2888 | [重塑数据：级联](https://leetcode.cn/problems/reshape-data-concatenate/) | 两张表级联后行数相加，用 `.shape` 验证级联结果是天然的调试手段 |
+| 2877 | [从表中创建 DataFrame](https://leetcode.cn/problems/create-a-dataframe-from-list/)（[题解](2877_从表中创建DataFrame.md)） | 上一题的 `pd.DataFrame(data, columns=...)` 构造，构造完用本题的 `.shape` 自查形状最稳妥 |
+| 2879 | [显示前三行](https://leetcode.cn/problems/display-the-first-three-rows/)（[题解](2879_显示前三行.md)） | `df.head(3)` 按行截取，继续熟悉「行是主轴」的约定（`len(df)` 数行的原因） |
+| 2880 | [数据选取](https://leetcode.cn/problems/select-data/)（[题解](2880_数据选取.md)） | 按列名选子表，操作前后用 `.shape` 对比即可直观看到列数变化 |
+| 2885 | [重命名列](https://leetcode.cn/problems/rename-columns/)（[题解](2885_重命名列.md)） | 修改 `columns` 元数据而不动数据块——形状不变，正好印证 `shape` 读的是元数据 |
+| 2888 | [重塑数据：级联](https://leetcode.cn/problems/reshape-data-concatenate/)（[题解](2888_重塑数据连结.md)） | 两张表级联后行数相加，用 `.shape` 验证级联结果是天然的调试手段 |

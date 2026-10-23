@@ -336,7 +336,7 @@ ORDER BY occurrences DESC, artist ASC;
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 596 | [超过 5 名学生的课](https://leetcode.cn/problems/classes-with-at-least-5-students/) | `GROUP BY` + `HAVING COUNT(*) >= 5` 组级过滤——在 2669 的分组计数骨架上叠加 `HAVING`，从「数所有组」到「只留满足条件的组」 |
-| 1757 | [可回收且低脂的产品](https://leetcode.cn/problems/recyclable-and-low-fat-products/) | `WHERE` 双布尔条件 + `COUNT`——对照 2669 理解「行级过滤后计数」与「分组后计数」的区别（前者无 `GROUP BY`，后者有） |
-| 1148 | [文章浏览 I](https://leetcode.cn/problems/article-views-i/) | `WHERE` 等值过滤 + `DISTINCT` 去重——对照 2669 理解「去重列出不同值」与「分组计数」的区别（`DISTINCT` 不做聚合，`GROUP BY` 可做聚合） |
+| 596 | [超过 5 名学生的课](https://leetcode.cn/problems/classes-with-at-least-5-students/)（[题解](../0501-0600/596_超过5名学生的课.md)） | `GROUP BY` + `HAVING COUNT(*) >= 5` 组级过滤——在 2669 的分组计数骨架上叠加 `HAVING`，从「数所有组」到「只留满足条件的组」 |
+| 1757 | [可回收且低脂的产品](https://leetcode.cn/problems/recyclable-and-low-fat-products/)（[题解](../1701-1800/1757_可回收且低脂的产品.md)） | `WHERE` 双布尔条件 + `COUNT`——对照 2669 理解「行级过滤后计数」与「分组后计数」的区别（前者无 `GROUP BY`，后者有） |
+| 1148 | [文章浏览 I](https://leetcode.cn/problems/article-views-i/)（[题解](../1101-1200/1148_文章浏览I.md)） | `WHERE` 等值过滤 + `DISTINCT` 去重——对照 2669 理解「去重列出不同值」与「分组计数」的区别（`DISTINCT` 不做聚合，`GROUP BY` 可做聚合） |
 | 2082 | [富有客户的数量](https://leetcode.cn/problems/the-number-of-rich-customers/)（[题解](../2001-2100/2082_富有客户的数量.md)） | `WHERE` + `COUNT(DISTINCT customer_id)`——对照 2669 的「先分组后 `COUNT(*)`」，2082 是「先过滤后 `COUNT(DISTINCT)`」，辨析两种计数路径的去重需求差异 |

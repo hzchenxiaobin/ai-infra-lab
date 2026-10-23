@@ -238,7 +238,7 @@ class Solution:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 171 | [Excel表列序号](https://leetcode.cn/problems/excel-sheet-column-number/) | 本题逆问题，正向累加的 26 进制，对比理解「合成无需平移、分解需要平移」 |
-| 12 | [整数转罗马数字](https://leetcode.cn/problems/integer-to-roman/) | 同样是「整数 → 符号串」的转换，但用贪心配面值而非取余，可对比两种思路 |
-| 504 | [七进制数](https://leetcode.cn/problems/base-7/) | 标准 0-indexed 进制转换（含负数），对比「含 0 数码」时无需 off-by-one 的简单情况 |
+| 171 | [Excel表列序号](https://leetcode.cn/problems/excel-sheet-column-number/)（[题解](../0101-0200/171_Excel表列序号.md)） | 本题逆问题，正向累加的 26 进制，对比理解「合成无需平移、分解需要平移」 |
+| 12 | [整数转罗马数字](https://leetcode.cn/problems/integer-to-roman/)（[题解](12_整数转罗马数字.md)） | 同样是「整数 → 符号串」的转换，但用贪心配面值而非取余，可对比两种思路 |
+| 504 | [七进制数](https://leetcode.cn/problems/base-7/)（[题解](../0501-0600/504_七进制数.md)） | 标准 0-indexed 进制转换（含负数），对比「含 0 数码」时无需 off-by-one 的简单情况 |
 | 50 | [Pow(x, n)](https://leetcode.cn/problems/powx-n/)（[题解](50_Powx_n.md)） | 另一类「数学 + 递推」母题，快速幂与进制分解共享「反复除以基数」的思想 |

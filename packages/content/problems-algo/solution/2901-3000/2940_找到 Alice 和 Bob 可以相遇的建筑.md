@@ -274,6 +274,6 @@ class Solution {
 |---|------|-------------|
 | 739 | [每日温度](https://leetcode.cn/problems/daily-temperatures/)（[题解](../0701-0800/739_每日温度.md)） | 单调栈求「右侧第一个更大」的单查询版，本题是其批量带阈值泛化 |
 | 1944 | [队列中可以看到的人数](https://leetcode.cn/problems/number-of-visible-people-in-a-queue/)（[题解](../1901-2000/1944_队列中可以看到的人数.md)） | 同一套「从右往左维护可见建筑」单调栈的姊妹题，顺带练习计数 |
-| 2454 | [下一个更大元素 IV](https://leetcode.cn/problems/next-greater-element-iv/)（[题解](../2401-2500/2454_下一个更大元素 IV.md)） | 求「第二个更大」元素，单调栈 + 懒删除小根堆，从另一个角度处理批量「下一个更大」 |
+| 2454 | [下一个更大元素 IV](https://leetcode.cn/problems/next-greater-element-iv/)（[题解](../2401-2500/2454_下一个更大元素%20IV.md)） | 求「第二个更大」元素，单调栈 + 懒删除小根堆，从另一个角度处理批量「下一个更大」 |
 | 2736 | [最大和查询](https://leetcode.cn/problems/maximum-sum-queries/)（[题解](../2701-2800/2736_最大和查询.md)） | 离线排序 + 单调栈上二分回答二维支配查询，与本题同一副骨架 |
 | 239 | [滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum/)（[题解](../0201-0300/239_滑动窗口最大值.md)） | 单调队列版「弹掉被支配元素」，对照理解单调结构不变量的维护手法 |

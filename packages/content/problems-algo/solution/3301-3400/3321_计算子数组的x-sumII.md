@@ -413,7 +413,7 @@ class Solution:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 3318 | [计算子数组的 x-sum I](https://leetcode.cn/problems/find-x-sum-of-all-k-long-subarrays-i/) | 本题的小数据版（$n \le 50$），逐窗口暴力可过，正好当对拍基准 |
+| 3318 | [计算子数组的 x-sum I](https://leetcode.cn/problems/find-x-sum-of-all-k-long-subarrays-i/)（[题解](3318_计算子数组的x-sumI.md)） | 本题的小数据版（$n \le 50$），逐窗口暴力可过，正好当对拍基准 |
 | 480 | [滑动窗口中位数](https://leetcode.cn/problems/sliding-window-median/)（[站内题解](../0401-0500/480_滑动窗口中位数.md)） | 「双有序集合切两半维护滑动窗口」的母题——那边按中位数切，这边按 top-x 门槛切，骨架完全同款 |
 | 347 | [前 K 个高频元素](https://leetcode.cn/problems/top-k-frequent-elements/)（[站内题解](../0301-0400/347_前K个高频元素.md)） | 静态数组取前 K 高频，本题是它的滑动窗口增量版（条目键在窗内还会变） |
 | 239 | [滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum/)（[站内题解](../0201-0300/239_滑动窗口最大值.md)） | 对照题——那边元素入窗即定序，单调队列 $O(n)$；这边键 (freq, value) 在窗内涨落，单调性被破坏，只能上平衡树 |

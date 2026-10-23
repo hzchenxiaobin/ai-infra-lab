@@ -304,8 +304,8 @@ class Trie2:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 208 | [实现 Trie (前缀树)](https://leetcode.cn/problems/implement-trie-prefix-tree/) | Trie 基础模板，本题为它的计数增强版，`is_end` → `cnt_end`/`cnt_pass` |
-| 211 | [添加与搜索单词 - 数据结构设计](https://leetcode.cn/problems/design-add-and-search-words-data-structure/) | Trie + 通配符 `.` 的 DFS 匹配，节点结构同 208 |
-| 677 | [键值映射](https://leetcode.cn/problems/map-sum-pairs/) | Trie 节点存 `val`，`sum(prefix)` 需前缀聚合——与 `cnt_pass` 同源，可改为「路径上累加 val」 |
-| 648 | [单词替换](https://leetcode.cn/problems/replace-words/) | Trie 前缀匹配找最短词根，复用 `_find` 走路径逻辑 |
-| 212 | [单词搜索 II](https://leetcode.cn/problems/word-search-ii/) | Trie + DFS 回溯，Trie 作为「待匹配词典」的索引结构 |
+| 208 | [实现 Trie (前缀树)](https://leetcode.cn/problems/implement-trie-prefix-tree/)（[题解](../0201-0300/208_实现Trie.md)） | Trie 基础模板，本题为它的计数增强版，`is_end` → `cnt_end`/`cnt_pass` |
+| 211 | [添加与搜索单词 - 数据结构设计](https://leetcode.cn/problems/design-add-and-search-words-data-structure/)（[题解](../0201-0300/211_添加与搜索单词.md)） | Trie + 通配符 `.` 的 DFS 匹配，节点结构同 208 |
+| 677 | [键值映射](https://leetcode.cn/problems/map-sum-pairs/)（[题解](../0601-0700/677_键值映射.md)） | Trie 节点存 `val`，`sum(prefix)` 需前缀聚合——与 `cnt_pass` 同源，可改为「路径上累加 val」 |
+| 648 | [单词替换](https://leetcode.cn/problems/replace-words/)（[题解](../0601-0700/648_单词替换.md)） | Trie 前缀匹配找最短词根，复用 `_find` 走路径逻辑 |
+| 212 | [单词搜索 II](https://leetcode.cn/problems/word-search-ii/)（[题解](../0201-0300/212_单词搜索II.md)） | Trie + DFS 回溯，Trie 作为「待匹配词典」的索引结构 |

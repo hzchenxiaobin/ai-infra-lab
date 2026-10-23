@@ -253,6 +253,6 @@ def createHelloWorld2():
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
 | 2620 | [计数器](https://leetcode.cn/problems/counter/)（[题解](../2601-2700/2620_计数器.md)） | 同属 30 Days of JS 开篇系列，闭包「记住**可变**状态 `n`」，对照本题闭包「记住**常量**」的零状态极简形态 |
-| 2666 | [只允许一次函数调用](https://leetcode.cn/problems/allow-one-function-call/) | 闭包加一个布尔标志位实现「调用一次后失效」，同一封装思想、不同语义（有状态 ↔ 一次性状态） |
-| 2665 | [计数器 II](https://leetcode.cn/problems/counter-ii/) | 返回 `counter/reset/increment/decrement` 一组方法共享同一私有状态，巩固「闭包封装多个操作」 |
-| 2623 | [记忆函数](https://leetcode.cn/problems/memoize/) | 闭包持有缓存字典，把「记忆」状态封进函数，是「函数 + 私有状态」的典型应用 |
+| 2666 | [只允许一次函数调用](https://leetcode.cn/problems/allow-one-function-call/)（[题解](2666_只允许一次函数调用.md)） | 闭包加一个布尔标志位实现「调用一次后失效」，同一封装思想、不同语义（有状态 ↔ 一次性状态） |
+| 2665 | [计数器 II](https://leetcode.cn/problems/counter-ii/)（[题解](2665_计数器II.md)） | 返回 `counter/reset/increment/decrement` 一组方法共享同一私有状态，巩固「闭包封装多个操作」 |
+| 2623 | [记忆函数](https://leetcode.cn/problems/memoize/)（[题解](2623_记忆函数.md)） | 闭包持有缓存字典，把「记忆」状态封进函数，是「函数 + 私有状态」的典型应用 |

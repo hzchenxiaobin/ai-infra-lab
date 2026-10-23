@@ -242,6 +242,6 @@ def str_to_int(s, base, digit_of):
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
 | 168 | [Excel表列名称](https://leetcode.cn/problems/excel-sheet-column-title/)（[题解](../0001-0100/168_Excel表列名称.md)） | 本题逆问题，分解方向，对比理解「合成无需平移、分解需要平移」 |
-| 8 | [字符串转换整数 (atoi)](https://leetcode.cn/problems/string-to-integer-atoi/) | 十进制版的「字符串转整数」，同一套 Horner 累乘加骨架（基数 10、数码 `ch-'0'`），多出符号与溢出处理 |
-| 13 | [罗马数字转整数](https://leetcode.cn/problems/roman-to-integer/) | 另一类「符号串 → 整数」转换，但罗马数字用「左小右大则减」的贪心规则而非位权累加，可对比两种映射思路 |
-| 504 | [七进制数](https://leetcode.cn/problems/base-7/) | 标准 0-indexed 进制转换（含负数与分解方向），对比「数码含 0」时分解方向也无需 off-by-one 的简单情况 |
+| 8 | [字符串转换整数 (atoi)](https://leetcode.cn/problems/string-to-integer-atoi/)（[题解](../0001-0100/8_字符串转换整数atoi.md)） | 十进制版的「字符串转整数」，同一套 Horner 累乘加骨架（基数 10、数码 `ch-'0'`），多出符号与溢出处理 |
+| 13 | [罗马数字转整数](https://leetcode.cn/problems/roman-to-integer/)（[题解](../0001-0100/13_罗马数字转整数.md)） | 另一类「符号串 → 整数」转换，但罗马数字用「左小右大则减」的贪心规则而非位权累加，可对比两种映射思路 |
+| 504 | [七进制数](https://leetcode.cn/problems/base-7/)（[题解](../0501-0600/504_七进制数.md)） | 标准 0-indexed 进制转换（含负数与分解方向），对比「数码含 0」时分解方向也无需 off-by-one 的简单情况 |

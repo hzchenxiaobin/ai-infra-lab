@@ -207,7 +207,7 @@ class Solution {
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 1195 | [Fizz Buzz Multithreaded](https://leetcode.cn/problems/fizz-buzz-multithreaded/) | 多线程版 Fizz Buzz，规则与本题相同，但需用互斥锁/条件变量协调四个线程的输出顺序，是「相同规则、不同执行模型」的并发延伸 |
+| 1195 | [Fizz Buzz Multithreaded](https://leetcode.cn/problems/fizz-buzz-multithreaded/)（[题解](../1101-1200/1195_交替打印字符串.md)） | 多线程版 Fizz Buzz，规则与本题相同，但需用互斥锁/条件变量协调四个线程的输出顺序，是「相同规则、不同执行模型」的并发延伸 |
 | 12 | [整数转罗马数字](https://leetcode.cn/problems/integer-to-roman/)（[题解](../0001-0100/12_整数转罗马数字.md)） | 贪心按面值配对，同样是「规则映射表驱动输出」的思想，面值表即规则表 |
-| 728 | [自除数](https://leetcode.cn/problems/self-dividing-numbers/) | 逐位取模判定数字能否整除自身每一位，是「取模判定」在数位层面的延伸练习 |
-| 507 | [完美数](https://leetcode.cn/problems/perfect-number/) | 枚举约数求和验证等于自身，整除性应用的另一面，对照本题的「整除即触发规则」 |
+| 728 | [自除数](https://leetcode.cn/problems/self-dividing-numbers/)（[题解](../0701-0800/728_自除数.md)） | 逐位取模判定数字能否整除自身每一位，是「取模判定」在数位层面的延伸练习 |
+| 507 | [完美数](https://leetcode.cn/problems/perfect-number/)（[题解](../0501-0600/507_完美数.md)） | 枚举约数求和验证等于自身，整除性应用的另一面，对照本题的「整除即触发规则」 |

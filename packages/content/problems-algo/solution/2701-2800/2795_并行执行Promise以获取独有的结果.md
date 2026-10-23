@@ -340,7 +340,7 @@ var promiseAllSettled = function (functions) {
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 2721 | [并行执行异步函数](https://leetcode.cn/problems/execute-asynchronous-functions-in-parallel/) | 手写 `Promise.all`——「首拒即拒、短路」版，与本题「拒绝也收、不短路」一字之差，对照阅读效果最佳（[题解](../2701-2800/2721_并行执行异步函数.md)） |
-| 2723 | [两个 Promise 对象相加](https://leetcode.cn/problems/add-two-promises/) | 两个 Promise 求和，串行 `await` 即可——`await` 串行语义的前置题，对照理解为何并发题不能用串行 `await`（[题解](../2701-2800/2723_两个Promise对象相加.md)） |
-| 2637 | [有时间限制的 Promise 对象](https://leetcode.cn/problems/promise-time-limit/) | `Promise.race` 在 `fn` 与超时 promise 间赛跑——`Promise.race`（任一定型即定型）的招牌题，与本题「全部定型才定型」形成对比（[题解](../2601-2700/2637_有时间限制的Promise对象.md)） |
-| 2636 | [Promise 对象池](https://leetcode.cn/problems/promise-pool/) | 控制并发池上限，手动调度 N 个 promise——承接并发调度思想，加入「限流」维度，进阶练习手动管理 promise 生命周期（[题解](../2601-2700/2636_Promise对象池.md)） |
+| 2721 | [并行执行异步函数](https://leetcode.cn/problems/execute-asynchronous-functions-in-parallel/)（[题解](2721_并行执行异步函数.md)） | 手写 `Promise.all`——「首拒即拒、短路」版，与本题「拒绝也收、不短路」一字之差，对照阅读效果最佳（[题解](../2701-2800/2721_并行执行异步函数.md)） |
+| 2723 | [两个 Promise 对象相加](https://leetcode.cn/problems/add-two-promises/)（[题解](2723_两个Promise对象相加.md)） | 两个 Promise 求和，串行 `await` 即可——`await` 串行语义的前置题，对照理解为何并发题不能用串行 `await`（[题解](../2701-2800/2723_两个Promise对象相加.md)） |
+| 2637 | [有时间限制的 Promise 对象](https://leetcode.cn/problems/promise-time-limit/)（[题解](../2601-2700/2637_有时间限制的Promise对象.md)） | `Promise.race` 在 `fn` 与超时 promise 间赛跑——`Promise.race`（任一定型即定型）的招牌题，与本题「全部定型才定型」形成对比（[题解](../2601-2700/2637_有时间限制的Promise对象.md)） |
+| 2636 | [Promise 对象池](https://leetcode.cn/problems/promise-pool/)（[题解](../2601-2700/2636_Promise对象池.md)） | 控制并发池上限，手动调度 N 个 promise——承接并发调度思想，加入「限流」维度，进阶练习手动管理 promise 生命周期（[题解](../2601-2700/2636_Promise对象池.md)） |

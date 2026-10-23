@@ -229,8 +229,8 @@ $$
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 478 | [在圆内随机生成点](https://leetcode.cn/problems/generate-random-point-in-a-circle/) | 拒绝采样经典应用，用外接正方形拒绝圆外点。 |
-| 497 | [非重叠矩形中的随机点](https://leetcode.cn/problems/random-point-in-non-overlapping-rectangles/) | 按面积加权前缀和 + 二分 + 拒绝/直接定位，概率采样进阶。 |
-| 519 | [随机翻转矩阵](https://leetcode.cn/problems/random-flip-matrix/) | 用哈希压缩 + Fisher–Yates 思想在稀疏空间均匀采样。 |
-| 382 | [链表随机节点](https://leetcode.cn/problems/linked-list-random-node/) | 蓄水池抽样，另一种「未知总量下的均匀采样」套路。 |
-| 398 | [随机数索引](https://leetcode.cn/problems/random-pick-index/) | 蓄水池抽样 R 实现，与拒绝采样互为补充的概率套路。 |
+| 478 | [在圆内随机生成点](https://leetcode.cn/problems/generate-random-point-in-a-circle/)（[题解](478_在圆内随机生成点.md)） | 拒绝采样经典应用，用外接正方形拒绝圆外点。 |
+| 497 | [非重叠矩形中的随机点](https://leetcode.cn/problems/random-point-in-non-overlapping-rectangles/)（[题解](497_非重叠矩形中的随机点.md)） | 按面积加权前缀和 + 二分 + 拒绝/直接定位，概率采样进阶。 |
+| 519 | [随机翻转矩阵](https://leetcode.cn/problems/random-flip-matrix/)（[题解](../0501-0600/519_随机翻转矩阵.md)） | 用哈希压缩 + Fisher–Yates 思想在稀疏空间均匀采样。 |
+| 382 | [链表随机节点](https://leetcode.cn/problems/linked-list-random-node/)（[题解](../0301-0400/382_链表随机节点.md)） | 蓄水池抽样，另一种「未知总量下的均匀采样」套路。 |
+| 398 | [随机数索引](https://leetcode.cn/problems/random-pick-index/)（[题解](../0301-0400/398_随机数索引.md)） | 蓄水池抽样 R 实现，与拒绝采样互为补充的概率套路。 |

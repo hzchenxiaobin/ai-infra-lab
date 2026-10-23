@@ -231,8 +231,8 @@ class Solution:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 468 | [验证 IP 地址](https://leetcode.cn/problems/validate-ip-address/) | IPv4/IPv6 规则校验——本题「按段解析/格式化 IPv4」的前置基本功，互为 IP 字符串处理的两面 |
-| 93 | [复原 IP 地址](https://leetcode.cn/problems/restore-ip-addresses/) | 从字符串回溯切分合法 IPv4——与本题「整数 → IPv4 字符串」方向相反的 IP 分段练习 |
-| 191 | [位 1 的个数](https://leetcode.cn/problems/number-of-1-bits/) | `n & (n-1)` 消最低位 1——与本题 `start & -start` 取最低位 1 互为姊妹技巧，同属「低位 bit 操作」家族 |
-| 393 | [UTF-8 编码验证](https://leetcode.cn/problems/utf-8-validation/) | 字节级位运算判前缀——bit manipulation 在编码/对齐场景的另一种应用 |
-| 476 | [数字的补数](https://leetcode.cn/problems/number-complement/) | 按位取反与掩码——补码/位掩码基本功，强化对 `& -x` 类位技巧的直觉 |
+| 468 | [验证 IP 地址](https://leetcode.cn/problems/validate-ip-address/)（[题解](../0401-0500/468_验证IP地址.md)） | IPv4/IPv6 规则校验——本题「按段解析/格式化 IPv4」的前置基本功，互为 IP 字符串处理的两面 |
+| 93 | [复原 IP 地址](https://leetcode.cn/problems/restore-ip-addresses/)（[题解](../0001-0100/93_复原IP地址.md)） | 从字符串回溯切分合法 IPv4——与本题「整数 → IPv4 字符串」方向相反的 IP 分段练习 |
+| 191 | [位 1 的个数](https://leetcode.cn/problems/number-of-1-bits/)（[题解](../0001-0100/191_位1的个数.md)） | `n & (n-1)` 消最低位 1——与本题 `start & -start` 取最低位 1 互为姊妹技巧，同属「低位 bit 操作」家族 |
+| 393 | [UTF-8 编码验证](https://leetcode.cn/problems/utf-8-validation/)（[题解](../0301-0400/393_UTF-8编码验证.md)） | 字节级位运算判前缀——bit manipulation 在编码/对齐场景的另一种应用 |
+| 476 | [数字的补数](https://leetcode.cn/problems/number-complement/)（[题解](../0401-0500/476_数字的补数.md)） | 按位取反与掩码——补码/位掩码基本功，强化对 `& -x` 类位技巧的直觉 |

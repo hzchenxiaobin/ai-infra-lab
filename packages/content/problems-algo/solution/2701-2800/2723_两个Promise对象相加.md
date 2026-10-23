@@ -218,8 +218,8 @@ async function sumPromises(promises) {
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 2621 | [睡眠函数](https://leetcode.cn/problems/sleep/) | 用 `setTimeout` 包成 Promise 再 `await`，把「t ms 后执行」升级为「t ms 后 resolve」——是理解 `await` 暂停语义的前置练习（[题解](../2601-2700/2621_睡眠函数.md)） |
-| 2637 | [有时间限制的 Promise 对象](https://leetcode.cn/problems/promise-time-limit/) | `Promise.race` 在 `fn` 与超时 Promise 间赛跑——是 `Promise.all`（全部等待）的对照面（任一完成），同为 Promise 组合范式（[题解](../2601-2700/2637_有时间限制的Promise对象.md)） |
-| 2636 | [Promise 对象池](https://leetcode.cn/problems/promise-pool/) | 用 `Promise.all` 管理并发池，控制同时运行的 Promise 数量——是「N 个 Promise 调度」的进阶，承接本题的 `Promise.all` 思想（[题解](../2601-2700/2636_Promise对象池.md)） |
-| 2715 | [执行可取消的延迟函数](https://leetcode.cn/problems/timeout-cancellation/) | `setTimeout` + `clearTimeout` 的定时器管理，与本题同属「30 天 JS」异步系列，从 Promise 组合转向定时器生命周期（[题解](../2701-2800/2715_执行可取消的延迟函数.md)） |
+| 2621 | [睡眠函数](https://leetcode.cn/problems/sleep/)（[题解](../2601-2700/2621_睡眠函数.md)） | 用 `setTimeout` 包成 Promise 再 `await`，把「t ms 后执行」升级为「t ms 后 resolve」——是理解 `await` 暂停语义的前置练习（[题解](../2601-2700/2621_睡眠函数.md)） |
+| 2637 | [有时间限制的 Promise 对象](https://leetcode.cn/problems/promise-time-limit/)（[题解](../2601-2700/2637_有时间限制的Promise对象.md)） | `Promise.race` 在 `fn` 与超时 Promise 间赛跑——是 `Promise.all`（全部等待）的对照面（任一完成），同为 Promise 组合范式（[题解](../2601-2700/2637_有时间限制的Promise对象.md)） |
+| 2636 | [Promise 对象池](https://leetcode.cn/problems/promise-pool/)（[题解](../2601-2700/2636_Promise对象池.md)） | 用 `Promise.all` 管理并发池，控制同时运行的 Promise 数量——是「N 个 Promise 调度」的进阶，承接本题的 `Promise.all` 思想（[题解](../2601-2700/2636_Promise对象池.md)） |
+| 2715 | [执行可取消的延迟函数](https://leetcode.cn/problems/timeout-cancellation/)（[题解](2715_执行可取消的延迟函数.md)） | `setTimeout` + `clearTimeout` 的定时器管理，与本题同属「30 天 JS」异步系列，从 Promise 组合转向定时器生命周期（[题解](../2701-2800/2715_执行可取消的延迟函数.md)） |
 | 2665 | [计数器 II](https://leetcode.cn/problems/counter-ii/)（[题解](../2601-2700/2665_计数器II.md)） | 闭包封装私有状态，同为「30 天 JS」设计题，对照「闭包捕获」与「async/await 捕获」两种异步值封装模式 |

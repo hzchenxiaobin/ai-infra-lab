@@ -253,6 +253,6 @@ class Solution {
 |---|------|-------------|
 | 1 | [两数之和](https://leetcode.cn/problems/two-sum/)（[题解](../0001-0100/1_两数之和.md)） | 哈希表查补数的鼻祖题，对比「查 x+k」与「查 target−x」的异同 |
 | 15 | [三数之和](https://leetcode.cn/problems/3sum/)（[题解](../0001-0100/15_三数之和.md)） | 排序 + 双指针去重的经典，对比双指针去重与哈希表去重两种思路 |
-| 219 | [存在重复元素 II](https://leetcode.cn/problems/contains-duplicate-ii/) | 哈希表查 nearby 重复，与 `k == 0` 分支的「频次判断」互为对照 |
-| 2006 | [差的绝对值为 K 的数对数目](https://leetcode.cn/problems/count-number-of-pairs-with-absolute-difference-k/) | 本题的「不去重」版本，数对按下标区分，更简单，适合作为入门过渡 |
+| 219 | [存在重复元素 II](https://leetcode.cn/problems/contains-duplicate-ii/)（[题解](../0201-0300/219_存在重复元素II.md)） | 哈希表查 nearby 重复，与 `k == 0` 分支的「频次判断」互为对照 |
+| 2006 | [差的绝对值为 K 的数对数目](https://leetcode.cn/problems/count-number-of-pairs-with-absolute-difference-k/)（[题解](../2001-2100/2006_差的绝对值为K的数对数目.md)） | 本题的「不去重」版本，数对按下标区分，更简单，适合作为入门过渡 |
 | 719 | [找出第 K 小的数对距离](https://leetcode.cn/problems/find-k-th-smallest-pair-distance/)（[题解](../0701-0800/719_找出第K小的数对距离.md)） | 数对距离 + 二分答案 + 双指针计数，532 的高阶延伸 |

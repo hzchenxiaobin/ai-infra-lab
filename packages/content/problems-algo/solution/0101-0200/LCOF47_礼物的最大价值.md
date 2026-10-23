@@ -239,6 +239,6 @@ class Solution {
 |---|------|-------------|
 | 64 | [最小路径和](https://leetcode.cn/problems/minimum-path-sum/)（[题解](../0001-0100/64_最小路径和.md)） | 本题的 min 镜像母题，对比「取 max」与「取 min」的聚合差异 |
 | 62 | [不同路径](https://leetcode.cn/problems/unique-paths/)（[题解](../0001-0100/62_不同路径.md)） | 网格 DP 计数版，巩固无后效性 + 最优子结构的判定 |
-| 63 | [不同路径 II](https://leetcode.cn/problems/unique-paths-ii/) | 带障碍格的网格 DP，转移时跳过障碍、注意边界与初值 |
-| 174 | [地下城游戏](https://leetcode.cn/problems/dungeon-game/) | 网格 DP **反向**（自底向上且含负数），强化「方向选择」与状态定义 |
+| 63 | [不同路径 II](https://leetcode.cn/problems/unique-paths-ii/)（[题解](../0001-0100/63_不同路径II.md)） | 带障碍格的网格 DP，转移时跳过障碍、注意边界与初值 |
+| 174 | [地下城游戏](https://leetcode.cn/problems/dungeon-game/)（[题解](174_地下城游戏.md)） | 网格 DP **反向**（自底向上且含负数），强化「方向选择」与状态定义 |
 | 120 | [三角形最小路径和](https://leetcode.cn/problems/triangle/)（[题解](120_三角形最小路径和.md)） | 三角形网格求最值，巩固「上/左」转移的边界处理 |

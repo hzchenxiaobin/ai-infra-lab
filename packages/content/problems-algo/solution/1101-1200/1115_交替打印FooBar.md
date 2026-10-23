@@ -294,8 +294,8 @@ public:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 1114 | [按序打印](https://leetcode.cn/problems/print-in-order/) | 三线程按 first→second→third 顺序执行，同样是同步原语入门，本题的「接力」模型直接套用 |
-| 1116 | [打印零与奇偶数](https://leetcode.cn/problems/print-zero-even-odd/) | 四个线程交替打印 0 与奇偶数，条件变量需配合「下一棒是谁」的状态机，承接本题的 turn 翻转 |
-| 1117 | [H2O 生成](https://leetcode.cn/problems/building-h2o/) | 两 H 一 O 交替释放，信号量配额控制（2 个 H 名额 + 1 个 O 名额），本题信号量方案的进阶 |
-| 1195 | [Fizz Buzz 多线程](https://leetcode.cn/problems/fizz-buzz-multithreaded/) | 四线程按数字整除关系分工，条件变量需区分多种状态转移，本题的多分支版 |
-| 1226 | [哲学家进餐问题](https://leetcode.cn/problems/the-dining-philosophers/) | 五线程共享叉子资源，避免死锁的经典并发题，对比本题只需「乒乓」两线程的简单性 |
+| 1114 | [按序打印](https://leetcode.cn/problems/print-in-order/)（[题解](1114_按序打印.md)） | 三线程按 first→second→third 顺序执行，同样是同步原语入门，本题的「接力」模型直接套用 |
+| 1116 | [打印零与奇偶数](https://leetcode.cn/problems/print-zero-even-odd/)（[题解](1116_打印零与奇偶数.md)） | 四个线程交替打印 0 与奇偶数，条件变量需配合「下一棒是谁」的状态机，承接本题的 turn 翻转 |
+| 1117 | [H2O 生成](https://leetcode.cn/problems/building-h2o/)（[题解](1117_H2O生成.md)） | 两 H 一 O 交替释放，信号量配额控制（2 个 H 名额 + 1 个 O 名额），本题信号量方案的进阶 |
+| 1195 | [Fizz Buzz 多线程](https://leetcode.cn/problems/fizz-buzz-multithreaded/)（[题解](1195_交替打印字符串.md)） | 四线程按数字整除关系分工，条件变量需区分多种状态转移，本题的多分支版 |
+| 1226 | [哲学家进餐问题](https://leetcode.cn/problems/the-dining-philosophers/)（[题解](../1201-1300/1226_哲学家进餐.md)） | 五线程共享叉子资源，避免死锁的经典并发题，对比本题只需「乒乓」两线程的简单性 |

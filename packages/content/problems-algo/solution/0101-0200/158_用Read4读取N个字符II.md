@@ -287,8 +287,8 @@ class Solution:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 157 | [用 Read4 读取 N 个字符](https://leetcode.cn/problems/read-n-characters-given-read4/) | 本题的单次调用版，`buf4` 是局部变量、多读可丢。先做 157 掌握「中转区 + 按需拷贝 + min 守边界」骨架，再加一层持久化即得 158 |
-| 232 | [用栈实现队列](https://leetcode.cn/problems/implement-queue-using-stacks/) | 双栈倒换摊销 O(1)，与本题「中转区 + 跨操作暂存」同属「用内部缓冲区适配两种粒度/两种顺序」的设计模式 |
-| 933 | [最近的请求次数](https://leetcode.cn/problems/number-of-recent-calls/) | 跨多次调用维护一个队列状态，对照本题跨多次 `read` 维护 `buf4` 缓存状态 |
-| 715 | [Range 模块](https://leetcode.cn/problems/range-module/) | 跨多次调用维护区间状态的设计题，对照本题跨调用维护缓冲区状态 |
-| 139 | [单词拆分](https://leetcode.cn/problems/word-break/) | 用 `dp` 数组缓存子问题结果避免重复计算，对照本题用 `buf4` 缓存多读字符避免重复读文件——都是「缓存换 I/O/计算」的思维 |
+| 157 | [用 Read4 读取 N 个字符](https://leetcode.cn/problems/read-n-characters-given-read4/)（[题解](157_用Read4读取N个字符.md)） | 本题的单次调用版，`buf4` 是局部变量、多读可丢。先做 157 掌握「中转区 + 按需拷贝 + min 守边界」骨架，再加一层持久化即得 158 |
+| 232 | [用栈实现队列](https://leetcode.cn/problems/implement-queue-using-stacks/)（[题解](../0201-0300/232_用栈实现队列.md)） | 双栈倒换摊销 O(1)，与本题「中转区 + 跨操作暂存」同属「用内部缓冲区适配两种粒度/两种顺序」的设计模式 |
+| 933 | [最近的请求次数](https://leetcode.cn/problems/number-of-recent-calls/)（[题解](../0901-1000/933_最近的请求次数.md)） | 跨多次调用维护一个队列状态，对照本题跨多次 `read` 维护 `buf4` 缓存状态 |
+| 715 | [Range 模块](https://leetcode.cn/problems/range-module/)（[题解](../0701-0800/715_Range模块.md)） | 跨多次调用维护区间状态的设计题，对照本题跨调用维护缓冲区状态 |
+| 139 | [单词拆分](https://leetcode.cn/problems/word-break/)（[题解](139_单词拆分.md)） | 用 `dp` 数组缓存子问题结果避免重复计算，对照本题用 `buf4` 缓存多读字符避免重复读文件——都是「缓存换 I/O/计算」的思维 |

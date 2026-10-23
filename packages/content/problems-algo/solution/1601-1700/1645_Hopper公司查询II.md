@@ -493,7 +493,7 @@ WHERE r.requested_at >= '2020-01-01' AND r.requested_at < '2021-01-01'
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
 | 1635 | [Hopper Company Queries I](https://leetcode.com/problems/hopper-company-queries-i/)（[题解](../1601-1700/1635_Hopper公司查询I.md)） | 同系列前作，`COUNT` 计数版——共享三表与 12 月骨架模板，对照 `COUNT`（空集返回 0）与 `AVG`（空集返回 NULL）的本质区别 |
-| 1174 | [即时食物配送 II](https://leetcode.cn/problems/immediate-food-delivery-ii/) | 多表 JOIN + `AVG` + 比率计算——同样是"JOIN 后聚合求均值"骨架，巩固 `AVG` 与 `GROUP BY` 配合 |
-| 511 | [游戏玩法分析 I](https://leetcode.cn/problems/game-play-analysis-i/) | `MIN` + `GROUP BY` 首次登录——最简聚合题，对照 `AVG`/`MIN`/`MAX` 等聚合函数的空集行为 |
-| 1321 | [餐厅营业额变化](https://leetcode.com/problems/restaurant-growth/) | `WITH RECURSIVE` + 累积窗口 + `AVG`——同样是"生成序列 + 聚合统计"模式，用窗口函数实现 7 天滚动均值，对照 1645 的按月静态均值 |
+| 1174 | [即时食物配送 II](https://leetcode.cn/problems/immediate-food-delivery-ii/)（[题解](../1101-1200/1174_即时食物配送II.md)） | 多表 JOIN + `AVG` + 比率计算——同样是"JOIN 后聚合求均值"骨架，巩固 `AVG` 与 `GROUP BY` 配合 |
+| 511 | [游戏玩法分析 I](https://leetcode.cn/problems/game-play-analysis-i/)（[题解](../0501-0600/511_游戏玩法分析I.md)） | `MIN` + `GROUP BY` 首次登录——最简聚合题，对照 `AVG`/`MIN`/`MAX` 等聚合函数的空集行为 |
+| 1321 | [餐厅营业额变化](https://leetcode.com/problems/restaurant-growth/)（[题解](../1301-1400/1321_餐馆营业额变化增长.md)） | `WITH RECURSIVE` + 累积窗口 + `AVG`——同样是"生成序列 + 聚合统计"模式，用窗口函数实现 7 天滚动均值，对照 1645 的按月静态均值 |
 | 180 | [连续出现的数字](https://leetcode.cn/problems/consecutive-numbers/)（[题解](../0101-0200/180_连续出现的数字.md)） | `LEFT JOIN` 自连接 + 条件筛选——`LEFT JOIN` 补缺行的思路对照，巩固"序列骨架 + LEFT JOIN 保行数"模式 |

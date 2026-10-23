@@ -214,6 +214,6 @@ $$f(n, m) = \big( f(n-1, m) + m \big) \bmod n$$
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
 | — | [剑指 Offer 51 / LCR 170. 数组中的逆序对](https://leetcode.cn/problems/shu-zu-zhong-de-ni-xu-dui-lcof/)（[题解](../0101-0200/LCOF51_数组中的逆序对.md)） | 同属剑指 Offer 经典题，用分治把暴力 $O(n^2)$ 优化到 $O(n \log n)$，思想同为「用数学结构避免逐个模拟」 |
-| 390 | [消除游戏](https://leetcode.cn/problems/elimination-game/) | 交替从左右删除首元素的变体约瑟夫问题，同样用递推公式 $O(\log n)$ 求解 |
-| 1823 | [找出游戏的获胜者](https://leetcode.cn/problems/find-the-winner-of-the-circular-game/) | 约瑟夫环的**完全同构题**（编号从 1 开始），套用本递推公式后加 1 即可 |
+| 390 | [消除游戏](https://leetcode.cn/problems/elimination-game/)（[题解](../0301-0400/390_消除游戏.md)） | 交替从左右删除首元素的变体约瑟夫问题，同样用递推公式 $O(\log n)$ 求解 |
+| 1823 | [找出游戏的获胜者](https://leetcode.cn/problems/find-the-winner-of-the-circular-game/)（[题解](../1801-1900/1823_找出游戏的获胜者.md)） | 约瑟夫环的**完全同构题**（编号从 1 开始），套用本递推公式后加 1 即可 |
 | 912 | [排序数组](https://leetcode.cn/problems/sort-an-array/)（[题解](../0901-1000/912_排序数组.md)） | 同为「用分治/递推优化暴力」的经典，体现「利用问题结构批量处理」的共性思维 |

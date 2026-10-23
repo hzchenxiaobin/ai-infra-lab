@@ -513,7 +513,7 @@ def leetcodify_friends_recommendations(
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
 | 1581 | [进店却未进行过交易的顾客](https://leetcode.cn/problems/customer-who-visited-but-did-not-make-any-transactions/)（[题解](../1501-1600/1581_进店却未进行过交易的顾客.md)） | 反连接入门招牌题——`LEFT JOIN ... IS NULL` / `NOT EXISTS` 排除有匹配的行，与本题 `NOT EXISTS` 排除好友同源，但 1581 是单表反连接，1917 是自连接后再反连接 |
-| 183 | [从不订购的客户](https://leetcode.cn/problems/customers-who-never-order/) | 反连接最经典母题——`LEFT JOIN ... IS NULL` 找从未订购的客户，巩固反连接三件套（`LEFT JOIN`/`NOT EXISTS`/`NOT IN`）的基础写法 |
+| 183 | [从不订购的客户](https://leetcode.cn/problems/customers-who-never-order/)（[题解](../0101-0200/183_从不订购的客户.md)） | 反连接最经典母题——`LEFT JOIN ... IS NULL` 找从未订购的客户，巩固反连接三件套（`LEFT JOIN`/`NOT EXISTS`/`NOT IN`）的基础写法 |
 | 1811 | [寻找面试候选人](https://leetcode.cn/problems/find-interview-candidates/)（[题解](../1801-1900/1811_寻找面试候选人.md)） | `UNION ALL` 逆透视 + 自连接三元组判定，与本题自连接 + `UNION` 对称化同为「宽表展开 + 自身关联」家族，但 1811 检测连续性，1911 检测共听数 |
 | 197 | [上升的温度](https://leetcode.cn/problems/rising-temperature/)（[题解](../0101-0200/197_上升的温度.md)） | 自连接做跨行比较（找比昨天温度高的日期），体会自连接 `ON` 条件中「不等 + 跨行关联」的写法，与本题 `ON day, song_id, user_id !=` 对照 |
-| 602 | [好友申请 II - 谁有最多的好友](https://leetcode.cn/problems/friend-requests-ii-who-has-the-most-friends/) | `UNION ALL` 合并 `requester_id`/`accepter_id` 两列为一列再 `GROUP BY` 计数，与本题 `UNION` 对称化好友表同类，体会「把宽表两列展开为长表」的逆透视技巧 |
+| 602 | [好友申请 II - 谁有最多的好友](https://leetcode.cn/problems/friend-requests-ii-who-has-the-most-friends/)（[题解](../0601-0700/602_好友申请II谁有最多的好友.md)） | `UNION ALL` 合并 `requester_id`/`accepter_id` 两列为一列再 `GROUP BY` 计数，与本题 `UNION` 对称化好友表同类，体会「把宽表两列展开为长表」的逆透视技巧 |

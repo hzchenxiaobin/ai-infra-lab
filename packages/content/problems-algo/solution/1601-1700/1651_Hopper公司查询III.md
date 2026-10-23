@@ -577,6 +577,6 @@ ROUND(0.125, 2) -- MySQL 8.0: 0.13（传统四舍五入）
 |---|------|-------------|
 | 1635 | [Hopper Company Queries I](https://leetcode.cn/problems/hopper-company-queries-i/)（[题解](../1601-1700/1635_Hopper公司查询I.md)） | 同表同骨架的前驱题——月度活跃司机数（累积计数）+ 接单数（分组计数），对照 1651 的滑动窗口平均，巩固"月度汇总 + LEFT JOIN 补零"模板 |
 | 1645 | [Hopper Company Queries II](https://leetcode.com/problems/hopper-company-queries-ii/)（[题解](../1601-1700/1645_Hopper公司查询II.md)） | Hopper 系列第二题——月度均值（AVG），与 1651 的窗口均值对照：II 是"每月独立取平均"，III 是"3 月窗口取平均"，巩固 COUNT → AVG → SUM+窗口的演进 |
-| 1321 | [餐厅营业额变化](https://leetcode.com/problems/restaurant-growth/) | `WITH RECURSIVE` + 窗口函数实现 7 天滚动和——同样是"生成序列 + 滑动窗口聚合"模式，窗口大小为 7 而非 3，对照自连接 vs 窗口函数两种实现 |
+| 1321 | [餐厅营业额变化](https://leetcode.com/problems/restaurant-growth/)（[题解](../1301-1400/1321_餐馆营业额变化增长.md)） | `WITH RECURSIVE` + 窗口函数实现 7 天滚动和——同样是"生成序列 + 滑动窗口聚合"模式，窗口大小为 7 而非 3，对照自连接 vs 窗口函数两种实现 |
 | 180 | [连续出现的数字](https://leetcode.cn/problems/consecutive-numbers/)（[题解](../0101-0200/180_连续出现的数字.md)） | `LEFT JOIN` 自连接取连续 3 行——与 1651 解法 A 的自连接三表同套路，`id = t1.id + 1` 对应 `month = m1.month + 1` |
-| 1204 | [Web 开发者最后能进入的人数](https://leetcode.cn/problems/last-person-to-fit-in-the-bus/) | `SUM OVER` 累积和 + 条件筛选——窗口函数的另一种应用（累积和 vs 滑动窗口和），对照 `ROWS UNBOUNDED PRECEDING` 与 `ROWS 2 FOLLOWING` 的区别 |
+| 1204 | [Web 开发者最后能进入的人数](https://leetcode.cn/problems/last-person-to-fit-in-the-bus/)（[题解](../1201-1300/1204_最后一个能进入巴士的人.md)） | `SUM OVER` 累积和 + 条件筛选——窗口函数的另一种应用（累积和 vs 滑动窗口和），对照 `ROWS UNBOUNDED PRECEDING` 与 `ROWS 2 FOLLOWING` 的区别 |

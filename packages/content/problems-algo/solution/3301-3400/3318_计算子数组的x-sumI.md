@@ -286,7 +286,7 @@ class Solution {
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 3321 | [计算子数组的 x-sum II](https://leetcode.cn/problems/find-x-sum-of-all-k-long-subarrays-ii/) | 本题的数据加强版（$n \le 10^5$、值域 $10^9$），第 5 节的双集合解法直接照搬，验证实现没夹带 $O(D \log D)$ 每窗重选的私货 |
+| 3321 | [计算子数组的 x-sum II](https://leetcode.cn/problems/find-x-sum-of-all-k-long-subarrays-ii/)（[题解](3321_计算子数组的x-sumII.md)） | 本题的数据加强版（$n \le 10^5$、值域 $10^9$），第 5 节的双集合解法直接照搬，验证实现没夹带 $O(D \log D)$ 每窗重选的私货 |
 | 480 | [滑动窗口中位数](https://leetcode.cn/problems/sliding-window-median/)（[站内题解](../0401-0500/480_滑动窗口中位数.md)） | 同款「滑窗 + 双有序集合劈两段」母版，按个数对半劈，与本文「按排名劈前 x」互为变体 |
 | 1825 | [求出 MK 平均值](https://leetcode.cn/problems/find-mk-average/)（[站内题解](../1801-1900/1825_求出MK平均值.md)） | 双集合维护滑窗内「最小的一段」，去掉最大 M 个与最小 M 个再求均值，三段式的进阶练习 |
 | 239 | [滑动窗口最大值](https://leetcode.cn/problems/sliding-window-maximum/)（[站内题解](../0201-0300/239_滑动窗口最大值.md)） | 滑窗内动态维护最值的另一条路——单调队列，$x = 1$ 且只需最大值时的专用神器 |

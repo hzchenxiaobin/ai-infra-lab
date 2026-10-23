@@ -360,5 +360,5 @@ LeetCode 数据库题默认 MySQL，本题 `DATEDIFF(first_neg, first_pos)` 即�
 | 550 | [游戏玩法分析 IV](https://leetcode.cn/problems/game-play-analysis-iv/)（[站内题解](../0501-0600/550_游戏玩法分析IV.md)） | 首次登录日期 + 次日回访判定，同款"依赖聚合"母题（首日聚合 $\to$ 回表比较） |
 | 1070 | [产品销售分析 III](https://leetcode.cn/problems/product-sales-analysis-iii/)（[站内题解](../1001-1100/1070_产品销售分析III.md)） | 组内 `MIN` 取首次，本题 CTE① 的最简版 |
 | 1549 | [每件商品的最新订单](https://leetcode.cn/problems/the-most-recent-orders-for-each-product/)（[站内题解](../1501-1600/1549_每件商品的最新订单.md)） | 组内按时间取最新一条，"聚合锚点"思想的纯化版 |
-| 197 | [上升的温度](https://leetcode.cn/problems/rising-temperature/) | `DATEDIFF` 日期差 + "比某条记录更晚"的过滤，练日期比较的基本功 |
+| 197 | [上升的温度](https://leetcode.cn/problems/rising-temperature/)（[题解](../0101-0200/197_上升的温度.md)） | `DATEDIFF` 日期差 + "比某条记录更晚"的过滤，练日期比较的基本功 |
 | 1454 | [活跃用户](https://leetcode.cn/problems/active-users/)（[站内题解](../1401-1500/1454_活跃用户.md)） | 首次出现后连续存在的判定，依赖聚合 + 日期运算的综合练习 |

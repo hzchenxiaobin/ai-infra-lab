@@ -220,5 +220,5 @@ class Solution:
 | 28 | [找出字符串中第一个匹配项的下标](https://leetcode.cn/problems/find-the-index-of-the-first-occurrence-in-a-string/)（[题解](../0001-0100/28_找出字符串中第一个匹配项的下标.md)） | 单模式字符串匹配母题，KMP 入门，对比本题的单词级朴素匹配 |
 | 8 | [字符串转换整数 (atoi)](https://leetcode.cn/problems/string-to-integer-atoi/)（[题解](../0001-0100/8_字符串转换整数atoi.md)） | 字符串模拟 + 边界处理，同为「扫描 + 状态收集」范式 |
 | 58 | [最后一个单词的长度](https://leetcode.cn/problems/length-of-last-word/)（[题解](../0001-0100/58_最后一个单词的长度.md)） | 从右向左扫描跳过尾随空格 + 数单词，单词级遍历的对照练习 |
-| 2109 | [向字符串添加空格](https://leetcode.cn/problems/adding-spaces-to-a-string/) | 在指定位置插入空格，字符串切分/拼接的逆向操作 |
-| 1816 | [截断句子](https://leetcode.cn/problems/truncate-sentence/) | 按空格切分取前 k 个单词重组，单词数组操作的基础练手 |
+| 2109 | [向字符串添加空格](https://leetcode.cn/problems/adding-spaces-to-a-string/)（[题解](../2101-2200/2109_向字符串添加空格.md)） | 在指定位置插入空格，字符串切分/拼接的逆向操作 |
+| 1816 | [截断句子](https://leetcode.cn/problems/truncate-sentence/)（[题解](../1801-1900/1816_截断句子.md)） | 按空格切分取前 k 个单词重组，单词数组操作的基础练手 |

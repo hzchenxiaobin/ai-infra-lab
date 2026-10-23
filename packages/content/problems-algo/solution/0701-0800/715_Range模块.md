@@ -303,6 +303,6 @@ class RangeModule:
 |---|------|-------------|
 | 57 | [插入区间](https://leetcode.cn/problems/insert-interval/)（[题解](../0001-0100/57_插入区间.md)） | 静态版 `addRange`——把一个新区间插入有序无交区间集合，三阶段扫描合并，715 的单操作前身 |
 | 56 | [合并区间](https://leetcode.cn/problems/merge-intervals/)（[题解](../0001-0100/56_合并区间.md)） | 一次性合并若干重叠区间，排序 + 线性扫描，区间并集的基础模板 |
-| 352 | [将数据流变为多个不相交区间](https://leetcode.cn/problems/data-stream-as-disjoint-intervals/) | 动态插入数值后查询不相交区间列表，与本题同属「有序 map 维护不相交区间」家族，只做并集无差集 |
-| 732 | [我的日程安排表 III](https://leetcode.cn/problems/my-calendar-iii/) | 动态区间加法 + 查询最大重叠层数，线段树/差分扫描线解法，与本题「动态区间维护」对照另一种数据结构选择 |
+| 352 | [将数据流变为多个不相交区间](https://leetcode.cn/problems/data-stream-as-disjoint-intervals/)（[题解](../0301-0400/352_将数据流变为多个不相交区间.md)） | 动态插入数值后查询不相交区间列表，与本题同属「有序 map 维护不相交区间」家族，只做并集无差集 |
+| 732 | [我的日程安排表 III](https://leetcode.cn/problems/my-calendar-iii/)（[题解](732_我的日程安排表III.md)） | 动态区间加法 + 查询最大重叠层数，线段树/差分扫描线解法，与本题「动态区间维护」对照另一种数据结构选择 |
 | 981 | [基于时间的键值存储](https://leetcode.cn/problems/time-based-key-value-store/)（[题解](../0901-1000/981_基于时间的键值存储.md)） | 有序映射 + `upper_bound` 二分定位，与本题「按键有序 + 上界前移一位」同源，时间戳版 |

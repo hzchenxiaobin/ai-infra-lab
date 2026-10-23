@@ -278,6 +278,6 @@ class Solution {
 |---|------|-------------|
 | 415 | [字符串相加](https://leetcode.cn/problems/add-strings/)（[题解](../0401-0500/415_字符串相加.md)） | 字符串模拟 + 逐位进位，同为「模拟 + 边界处理」套路 |
 | 165 | [比较版本号](https://leetcode.cn/problems/compare-version-numbers/)（[题解](../0101-0200/165_比较版本号.md)） | 字符串切分 + 逐段解析，字符串解析的另一种形态 |
-| 468 | [验证 IP 地址](https://leetcode.cn/problems/validate-ip-address/) | 分段 + 规则校验，状态机/规则模拟的进阶 |
-| 65 | [有效数字](https://leetcode.cn/problems/valid-number/) | 更复杂的状态机，本题 DFA 思路的直接延伸 |
-| 13 | [罗马数字转整数](https://leetcode.cn/problems/roman-to-integer/) | 字符串按规则解析累加，另一类「规则驱动」模拟 |
+| 468 | [验证 IP 地址](https://leetcode.cn/problems/validate-ip-address/)（[题解](../0401-0500/468_验证IP地址.md)） | 分段 + 规则校验，状态机/规则模拟的进阶 |
+| 65 | [有效数字](https://leetcode.cn/problems/valid-number/)（[题解](65_有效数字.md)） | 更复杂的状态机，本题 DFA 思路的直接延伸 |
+| 13 | [罗马数字转整数](https://leetcode.cn/problems/roman-to-integer/)（[题解](13_罗马数字转整数.md)） | 字符串按规则解析累加，另一类「规则驱动」模拟 |

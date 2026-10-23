@@ -344,5 +344,5 @@ class Solution:
 |---|------|-------------|
 | 224 | [基本计算器](https://leetcode.cn/problems/basic-calculator/)（[站内题解](../0201-0300/224_基本计算器.md)） | 栈处理括号与一元符号，表达式求值入门 |
 | 726 | [原子的数量](https://leetcode.cn/problems/number-of-atoms/)（[站内题解](726_原子的数量.md)） | 栈处理嵌套括号 + 倍数累加，同属「自相似结构解析」 |
-| 394 | [字符串解码](https://leetcode.cn/problems/decode-string/) | 嵌套 `k[...]` 的递归/栈解码，括号递归同构 |
-| 1096 | [花括号展开 II](https://leetcode.cn/problems/brace-expansion-ii/) | 更复杂的嵌套表达式语法解析，递归下降进阶 |
+| 394 | [字符串解码](https://leetcode.cn/problems/decode-string/)（[题解](../0301-0400/394_字符串解码.md)） | 嵌套 `k[...]` 的递归/栈解码，括号递归同构 |
+| 1096 | [花括号展开 II](https://leetcode.cn/problems/brace-expansion-ii/)（[题解](../1001-1100/1096_花括号展开II.md)） | 更复杂的嵌套表达式语法解析，递归下降进阶 |

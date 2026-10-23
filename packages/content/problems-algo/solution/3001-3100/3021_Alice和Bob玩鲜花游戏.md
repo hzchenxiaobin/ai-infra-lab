@@ -205,8 +205,8 @@ class Solution:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 292 | [Nim 游戏](https://leetcode.cn/problems/nim-game/) | 「找规律出 O(1) 公式」的假博弈代表作，结论 $n \bmod 4 \neq 0$，与本题同属策略无关型 |
+| 292 | [Nim 游戏](https://leetcode.cn/problems/nim-game/)（[题解](../0201-0300/292_Nim游戏.md)） | 「找规律出 O(1) 公式」的假博弈代表作，结论 $n \bmod 4 \neq 0$，与本题同属策略无关型 |
 | 877 | [石子游戏](https://leetcode.cn/problems/stone-game/)（[题解](../0801-0900/877_石子游戏.md)） | 真博弈——收益不对称、需要区间 DP + Minimax，与本题「策略无关」形成鲜明对照 |
-| 486 | [预测赢家](https://leetcode.cn/problems/predict-the-winner/) | 博弈 DP 入门，判断先手能否不输，练「先手必胜/不败」的状态设计 |
-| 319 | [灯泡开关](https://leetcode.cn/problems/bulb-switcher/) | 纯数学找规律推闭合公式 $\lfloor\sqrt{n}\rfloor$，训练「从模拟到公式」的化简直觉 |
-| 2029 | [石子游戏 IX](https://leetcode.cn/problems/stone-game-ix/) | 胜负由奇偶性与余数分类主导的博弈，练「按局面分类讨论」的严谨性 |
+| 486 | [预测赢家](https://leetcode.cn/problems/predict-the-winner/)（[题解](../0401-0500/486_预测赢家.md)） | 博弈 DP 入门，判断先手能否不输，练「先手必胜/不败」的状态设计 |
+| 319 | [灯泡开关](https://leetcode.cn/problems/bulb-switcher/)（[题解](../0301-0400/319_灯泡开关.md)） | 纯数学找规律推闭合公式 $\lfloor\sqrt{n}\rfloor$，训练「从模拟到公式」的化简直觉 |
+| 2029 | [石子游戏 IX](https://leetcode.cn/problems/stone-game-ix/)（[题解](../2001-2100/2029_石子游戏IX.md)） | 胜负由奇偶性与余数分类主导的博弈，练「按局面分类讨论」的严谨性 |

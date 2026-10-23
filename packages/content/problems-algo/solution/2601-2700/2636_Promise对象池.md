@@ -352,8 +352,8 @@ await Promise.all(
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 2637 | [有时间限制的 Promise 对象](https://leetcode.cn/problems/promise-time-limit/) | 给单个 Promise 加超时取消，与本题给一批 Promise 加并发上限是 Promise 调度题的两面——一个控"超时"，一个控"并发" |
-| 2721 | [并行执行异步函数](https://leetcode.cn/problems/execute-asynchronous-functions-in-parallel/) | 本题 `n` 等于数组长度时的退化情形，先理解无界并行（`Promise.all`）再看有界池，层次分明 |
-| 2723 | [两个 Promise 对象相加](https://leetcode.cn/problems/add-two-promises/) | `Promise.all` 接收两个 Promise 后 `.then` 拿值，是"等待并发 Promise 全部完成"的最小用例，对照本题池收尾时 `completed === total` 的"全部完成"判定 |
-| 2627 | [函数防抖](https://leetcode.cn/problems/debounce/) | 同属"事件驱动调度"家族——防抖靠 `clearTimeout/setTimeout` 在调用间重置时钟，对象池靠 `onResolve/next()` 在 resolve 间补位，都是"用回调管时序" |
-| 2626 | [数组归约运算](https://leetcode.cn/problems/array-reduce-transformation/) | `reduce` 的串行累加器是 `n=1` 串行调度的同步版缩影，对比异步池把"串行依赖"放松成"至多 `n` 并发" |
+| 2637 | [有时间限制的 Promise 对象](https://leetcode.cn/problems/promise-time-limit/)（[题解](2637_有时间限制的Promise对象.md)） | 给单个 Promise 加超时取消，与本题给一批 Promise 加并发上限是 Promise 调度题的两面——一个控"超时"，一个控"并发" |
+| 2721 | [并行执行异步函数](https://leetcode.cn/problems/execute-asynchronous-functions-in-parallel/)（[题解](../2701-2800/2721_并行执行异步函数.md)） | 本题 `n` 等于数组长度时的退化情形，先理解无界并行（`Promise.all`）再看有界池，层次分明 |
+| 2723 | [两个 Promise 对象相加](https://leetcode.cn/problems/add-two-promises/)（[题解](../2701-2800/2723_两个Promise对象相加.md)） | `Promise.all` 接收两个 Promise 后 `.then` 拿值，是"等待并发 Promise 全部完成"的最小用例，对照本题池收尾时 `completed === total` 的"全部完成"判定 |
+| 2627 | [函数防抖](https://leetcode.cn/problems/debounce/)（[题解](2627_函数防抖.md)） | 同属"事件驱动调度"家族——防抖靠 `clearTimeout/setTimeout` 在调用间重置时钟，对象池靠 `onResolve/next()` 在 resolve 间补位，都是"用回调管时序" |
+| 2626 | [数组归约运算](https://leetcode.cn/problems/array-reduce-transformation/)（[题解](2626_数组归约运算.md)） | `reduce` 的串行累加器是 `n=1` 串行调度的同步版缩影，对比异步池把"串行依赖"放松成"至多 `n` 并发" |

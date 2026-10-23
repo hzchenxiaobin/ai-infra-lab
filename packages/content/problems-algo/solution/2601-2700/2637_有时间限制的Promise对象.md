@@ -275,7 +275,7 @@ var timeLimit = function (fn, t) {
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 2621 | [睡眠函数](https://leetcode.cn/problems/sleep/) | `new Promise(r => setTimeout(r, millis))`，一次性延迟回调；本题把 setTimeout 的 reject 用作超时闸门，承接"定时器驱动状态转移"思想（[题解](../2601-2700/2621_睡眠函数.md)） |
-| 2622 | [有时间限制的缓存](https://leetcode.cn/problems/cache-with-time-limit/) | `setTimeout` + `clearTimeout` 管键过期，覆盖时必须清旧 timer 防误删；本题用定时器做超时拒绝，思想相通 |
-| 2636 | [串行处理 promise](https://leetcode.cn/problems/promise-pool/) | Promise 的调度与并发控制，承接对 Promise 链与 async/await 时序的理解 |
-| 2715 | [执行可取消的延迟函数](https://leetcode.cn/problems/timeout-cancellation/) | 在 2621 基础上加 cancel 取消延迟，与本题超时取消是"延迟 + 撤销"的两种应用 |
+| 2621 | [睡眠函数](https://leetcode.cn/problems/sleep/)（[题解](2621_睡眠函数.md)） | `new Promise(r => setTimeout(r, millis))`，一次性延迟回调；本题把 setTimeout 的 reject 用作超时闸门，承接"定时器驱动状态转移"思想（[题解](../2601-2700/2621_睡眠函数.md)） |
+| 2622 | [有时间限制的缓存](https://leetcode.cn/problems/cache-with-time-limit/)（[题解](2622_有时间限制的缓存.md)） | `setTimeout` + `clearTimeout` 管键过期，覆盖时必须清旧 timer 防误删；本题用定时器做超时拒绝，思想相通 |
+| 2636 | [串行处理 promise](https://leetcode.cn/problems/promise-pool/)（[题解](2636_Promise对象池.md)） | Promise 的调度与并发控制，承接对 Promise 链与 async/await 时序的理解 |
+| 2715 | [执行可取消的延迟函数](https://leetcode.cn/problems/timeout-cancellation/)（[题解](../2701-2800/2715_执行可取消的延迟函数.md)） | 在 2621 基础上加 cancel 取消延迟，与本题超时取消是"延迟 + 撤销"的两种应用 |

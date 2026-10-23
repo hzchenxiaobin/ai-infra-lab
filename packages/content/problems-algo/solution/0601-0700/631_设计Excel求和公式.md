@@ -379,6 +379,6 @@ set(r, c, v):
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
 | 146 | [LRU 缓存](https://leetcode.cn/problems/lru-cache/)（[题解](../0101-0200/146_LRU缓存.md)） | 同为"设计 + 数据结构组合"的 Hard 设计题，对照哈希+双向链表 vs 懒求值+记忆化两种设计范式 |
-| 690 | [员工的重要性](https://leetcode.cn/problems/employee-importance/) | 给定员工层级（树 / DAG），求某员工及其所有下属的重要性之和——本质是同样的递归求和，无 memo 也会爆 |
-| 399 | [除法求值](https://leetcode.cn/problems/evaluate-division/) | 变量间的除法关系构成图，查询时沿图路径计算——同为"图上按需递归计算"的思路 |
+| 690 | [员工的重要性](https://leetcode.cn/problems/employee-importance/)（[题解](690_员工的重要性.md)） | 给定员工层级（树 / DAG），求某员工及其所有下属的重要性之和——本质是同样的递归求和，无 memo 也会爆 |
+| 399 | [除法求值](https://leetcode.cn/problems/evaluate-division/)（[题解](../0301-0400/399_除法求值.md)） | 变量间的除法关系构成图，查询时沿图路径计算——同为"图上按需递归计算"的思路 |
 | 207 | [课程表](https://leetcode.cn/problems/course-schedule/)（[题解](../0201-0300/207_课程表.md)） | 拓扑排序判断 DAG 是否有环——本题保证无环，但若取消该约束就需要拓扑排序来检测 |

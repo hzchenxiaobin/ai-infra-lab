@@ -223,8 +223,8 @@ $$s \text{ 是 ASCII 回文} \;\Longleftrightarrow\; \text{每个字符} \in \{f
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 125 | [验证回文串](https://leetcode.cn/problems/valid-palindrome/) | 最基础的双指针判回文模板，本题把"指针"搬到了虚拟位串上 |
-| 9 | [回文数](https://leetcode.cn/problems/palindrome-number/) | 反转一半数字即可判定，与双指针收缩同源的"只看一半"思想 |
-| 190 | [颠倒二进制位](https://leetcode.cn/problems/reverse-bits/) | $\mathrm{rev}_8$ 就是它的 8 位迷你版，第 5 节字节级刻画的基石 |
-| 234 | [回文链表](https://leetcode.cn/problems/palindrome-linked-list/) | 结构不可随机访问时的回文判定，与"虚拟位串"异曲同工 |
-| 4021 | [得到旋转回文字符串的最少操作次数 I](https://leetcode.cn/problems/minimum-operations-to-make-a-rotated-palindrome-i/) | 同目录近邻题，回文判定在"旋转"变体下的运用 |
+| 125 | [验证回文串](https://leetcode.cn/problems/valid-palindrome/)（[题解](../0101-0200/125_验证回文串.md)） | 最基础的双指针判回文模板，本题把"指针"搬到了虚拟位串上 |
+| 9 | [回文数](https://leetcode.cn/problems/palindrome-number/)（[题解](../0001-0100/9_回文数.md)） | 反转一半数字即可判定，与双指针收缩同源的"只看一半"思想 |
+| 190 | [颠倒二进制位](https://leetcode.cn/problems/reverse-bits/)（[题解](../0101-0200/190_颠倒二进制位.md)） | $\mathrm{rev}_8$ 就是它的 8 位迷你版，第 5 节字节级刻画的基石 |
+| 234 | [回文链表](https://leetcode.cn/problems/palindrome-linked-list/)（[题解](../0201-0300/234_回文链表.md)） | 结构不可随机访问时的回文判定，与"虚拟位串"异曲同工 |
+| 4021 | [得到旋转回文字符串的最少操作次数 I](https://leetcode.cn/problems/minimum-operations-to-make-a-rotated-palindrome-i/)（[题解](4021_得到旋转回文字符串的最少操作次数I.md)） | 同目录近邻题，回文判定在"旋转"变体下的运用 |

@@ -214,7 +214,7 @@ class Solution:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 146 | [LRU 缓存](https://leetcode.cn/problems/lru-cache/) | 访问即提到最前的**在线**版，哈希 + 双向链表 $O(1)$ 搬移 |
-| 3217 | [从链表中移除在数组中存在的节点](https://leetcode.cn/problems/delete-nodes-from-linked-list-present-in-array/) | 同款「哈希集合判重 + 保序拼接」组合拳 |
-| 950 | [按递增顺序显示卡牌](https://leetcode.cn/problems/reveal-cards-in-increasing-order/) | 逆向模拟经典题——正着难推就倒着构造 |
-| 380 | [O(1) 时间插入、删除和获取随机元素](https://leetcode.cn/problems/insert-delete-getrandom-o1/) | 哈希表与另一结构互相索引的通用手法，与本题扩展节的哈希↔链表互指同源 |
+| 146 | [LRU 缓存](https://leetcode.cn/problems/lru-cache/)（[题解](../0101-0200/146_LRU缓存.md)） | 访问即提到最前的**在线**版，哈希 + 双向链表 $O(1)$ 搬移 |
+| 3217 | [从链表中移除在数组中存在的节点](https://leetcode.cn/problems/delete-nodes-from-linked-list-present-in-array/)（[题解](3217_从链表中移除在数组中存在的节点.md)） | 同款「哈希集合判重 + 保序拼接」组合拳 |
+| 950 | [按递增顺序显示卡牌](https://leetcode.cn/problems/reveal-cards-in-increasing-order/)（[题解](../0901-1000/950_按递增顺序显示卡牌.md)） | 逆向模拟经典题——正着难推就倒着构造 |
+| 380 | [O(1) 时间插入、删除和获取随机元素](https://leetcode.cn/problems/insert-delete-getrandom-o1/)（[题解](../0301-0400/380_O1时间插入删除和获取随机元素.md)） | 哈希表与另一结构互相索引的通用手法，与本题扩展节的哈希↔链表互指同源 |

@@ -230,7 +230,7 @@ class Solution:
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
 | 1 | [两数之和](https://leetcode.cn/problems/two-sum/)（[题解](../0001-0100/1_两数之和.md)） | 哈希表查补数的母题，本题是其「树形版」 |
-| 167 | [两数之和 II - 输入有序数组](https://leetcode.cn/problems/two-sum-ii-input-array-is-sorted/) | 有序数组双指针，本题中序+双指针解法直接归约于此 |
+| 167 | [两数之和 II - 输入有序数组](https://leetcode.cn/problems/two-sum-ii-input-array-is-sorted/)（[题解](../0101-0200/167_两数之和%20II%20-%20输入有序数组.md)） | 有序数组双指针，本题中序+双指针解法直接归约于此 |
 | 173 | [二叉搜索树迭代器](https://leetcode.cn/problems/binary-search-tree-iterator/)（[题解](../0101-0200/173_二叉搜索树迭代器.md)） | 受控中序遍历，是 $O(h)$ 空间双指针解法的基础 |
 | 121 | [买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/)（[题解](../0101-0200/121_买卖股票的最佳时机.md)） | 同样用「遍历时维护已见集合/最值」的单遍扫描思路 |
 | 15 | [三数之和](https://leetcode.cn/problems/3sum/)（[题解](../0001-0100/15_三数之和.md)） | 两数之和的扩展，排序 + 双指针去重，承接本题双指针思路 |

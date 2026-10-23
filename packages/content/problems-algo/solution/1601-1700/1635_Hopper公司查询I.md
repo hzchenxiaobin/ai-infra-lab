@@ -574,8 +574,8 @@ WHERE r.requested_at >= '2020-01-01' AND r.requested_at < '2021-01-01'
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 1636 | [按照频率将数组升序排序](https://leetcode.cn/problems/sort-array-by-increasing-frequency/) | `GROUP BY` + `COUNT` + 多级排序——同样是"分组计数"骨架，但作用于数组而非表，巩固 `GROUP BY + COUNT` 模板 |
+| 1636 | [按照频率将数组升序排序](https://leetcode.cn/problems/sort-array-by-increasing-frequency/)（[题解](1636_按照频率将数组升序排序.md)） | `GROUP BY` + `COUNT` + 多级排序——同样是"分组计数"骨架，但作用于数组而非表，巩固 `GROUP BY + COUNT` 模板 |
 | 1174 | [即时食物配送 II](https://leetcode.cn/problems/immediate-food-delivery-ii/)（[题解](../1101-1200/1174_即时食物配送II.md)） | 多表 JOIN + `GROUP BY` + 比率计算——与 1635 同为"JOIN 后分组统计"骨架，对照累积 vs 分组两种计数模式 |
-| 602 | [好友申请 II 谁有最多好友](https://leetcode.cn/problems/friend-requests-ii-who-has-the-most-friends/) | `UNION ALL` 合并两列 + `GROUP BY` + 排序——序列合并与分组计数的组合，巩固"多源数据合并后分组"思路 |
-| 1321 | [餐厅营业额变化](https://leetcode.com/problems/restaurant-growth/) | `WITH RECURSIVE` + 累积窗口 + `GROUP BY`——同样是"生成序列 + 累积统计"模式，用窗口函数实现 7 天滚动和，对照 1635 的 LEFT JOIN 累积计数 |
+| 602 | [好友申请 II 谁有最多好友](https://leetcode.cn/problems/friend-requests-ii-who-has-the-most-friends/)（[题解](../0601-0700/602_好友申请II谁有最多的好友.md)） | `UNION ALL` 合并两列 + `GROUP BY` + 排序——序列合并与分组计数的组合，巩固"多源数据合并后分组"思路 |
+| 1321 | [餐厅营业额变化](https://leetcode.com/problems/restaurant-growth/)（[题解](../1301-1400/1321_餐馆营业额变化增长.md)） | `WITH RECURSIVE` + 累积窗口 + `GROUP BY`——同样是"生成序列 + 累积统计"模式，用窗口函数实现 7 天滚动和，对照 1635 的 LEFT JOIN 累积计数 |
 | 180 | [连续出现的数字](https://leetcode.cn/problems/consecutive-numbers/)（[题解](../0101-0200/180_连续出现的数字.md)） | `LEFT JOIN` 自连接 + 条件筛选——累积/连续判定型 JOIN，对照 1635 的 LEFT JOIN 累积计数思路 |

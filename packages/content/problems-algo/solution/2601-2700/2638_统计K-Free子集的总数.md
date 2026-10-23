@@ -202,6 +202,6 @@ class Solution:
 
 | # | 题目 | 与本题的关联 |
 |---|------|-------------|
-| 198 | [打家劫舍](https://leetcode.cn/problems/house-robber/) | 本组内 DP 的母题，$f[i]=f[i-1]+f[i-2]$ 的相邻不可同选模型 |
-| 2597 | [美丽子集的数目](https://leetcode.cn/problems/the-number-of-beautiful-subsets/) | 几乎同构的免费题，子集中任意两元素差不为 $k$，含重复元素需额外处理频次 |
-| 213 | [打家劫舍 II](https://leetcode.cn/problems/house-robber-ii/) | 打家劫舍的环形变体，拆环为线的分组思想与本题分组乘积异曲同工 |
+| 198 | [打家劫舍](https://leetcode.cn/problems/house-robber/)（[题解](../0101-0200/198_打家劫舍.md)） | 本组内 DP 的母题，$f[i]=f[i-1]+f[i-2]$ 的相邻不可同选模型 |
+| 2597 | [美丽子集的数目](https://leetcode.cn/problems/the-number-of-beautiful-subsets/)（[题解](../2501-2600/2597_美丽子集的数目.md)） | 几乎同构的免费题，子集中任意两元素差不为 $k$，含重复元素需额外处理频次 |
+| 213 | [打家劫舍 II](https://leetcode.cn/problems/house-robber-ii/)（[题解](../0201-0300/213_打家劫舍II.md)） | 打家劫舍的环形变体，拆环为线的分组思想与本题分组乘积异曲同工 |
