@@ -20,7 +20,7 @@ export interface ProblemRowData {
   judgeType: string;
   externalUrl: string;
   tags: string[];
-  progressStatus: "unseen" | "seen" | "mastered" | "ac" | "skipped";
+  progressStatus: "unseen" | "todo" | "seen" | "mastered" | "ac" | "skipped";
   note: string | null;
   /** GPU 面试题频次档（仅刷题 GPU 分区有值）：high 高频 / mid 中频 */
   tier?: "high" | "mid" | null;
@@ -28,6 +28,7 @@ export interface ProblemRowData {
 
 const PROGRESS_STATES = [
   { value: "unseen", label: "没写过", hint: "完全没写过，点击重置为该状态（备注保留）" },
+  { value: "todo", label: "待写", hint: "学习过（读过题/学过解法），但还没写代码" },
   { value: "seen", label: "需复习", hint: "写过但还没完全掌握，留待后续复习" },
   { value: "ac", label: "已完全掌握", hint: "已完全掌握（计入刷题统计）" },
   { value: "skipped", label: "不需要写", hint: "判定不需要刷的题（不考/已熟悉同类题），不计入刷题统计" },

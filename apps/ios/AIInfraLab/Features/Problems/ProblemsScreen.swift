@@ -125,7 +125,7 @@ final class ProblemsModel {
                 knowledgePoint: knowledgePoint,
                 search: trimmed.isEmpty ? nil : trimmed,
                 progress: progressFilter.flatMap { raw in
-                    ["unseen", "seen", "ac", "skipped"].contains(raw) ? raw : nil
+                    ["unseen", "todo", "seen", "ac", "skipped"].contains(raw) ? raw : nil
                 }.flatMap(ProgressStatus.init(rawValue:)),
                 solved: nil,
                 interview: true,
@@ -291,6 +291,7 @@ struct ProblemsScreen: View {
                 ), options: [
                     .init("全部状态", nil),
                     .init("没写过", "unseen"),
+                    .init("待写", "todo"),
                     .init("需复习", "seen"),
                     .init("已完全掌握", "ac"),
                     .init("不需要写", "skipped"),

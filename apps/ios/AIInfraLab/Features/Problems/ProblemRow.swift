@@ -20,6 +20,7 @@ struct ProblemRow: View {
 
     private let progressStates: [(value: String, label: String)] = [
         ("unseen", "没写过"),
+        ("todo", "待写"),
         ("seen", "需复习"),
         ("ac", "已完全掌握"),
         ("skipped", "不需要写"),

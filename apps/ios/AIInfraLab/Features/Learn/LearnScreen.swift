@@ -306,7 +306,7 @@ private struct DayCell: View {
 
     private var borderColor: Color {
         switch day.status {
-        case .unseen, .skipped: return .line
+        case .unseen, .todo, .skipped: return .line
         case .seen: return Color.accent600.opacity(0.4)
         case .mastered, .ac: return .accent600
         }

@@ -1,0 +1,1 @@
+ALTER TABLE `user_progress` MODIFY COLUMN `status` enum('unseen','todo','seen','mastered','ac','skipped') NOT NULL DEFAULT 'unseen';

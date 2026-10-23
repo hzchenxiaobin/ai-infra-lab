@@ -180,6 +180,22 @@ run("problem router（集成）", () => {
       expect(bySkipped.total).toBe(1);
       expect(bySkipped.items[0].id).toBe("lc:zztest2");
       expect(bySkipped.items[0].ac).toBe(false);
+
+      // progress=todo 筛选：待写（学习过还没写代码）命中且不计 AC
+      expect(
+        (await caller.problem.list({ source: "leetcode", tag: "zz-test-array", progress: "todo", page: 1, pageSize: 50 })).total,
+      ).toBe(0);
+      await caller.progress.mark({ contentId: "lc:zztest2", status: "todo" });
+      const byTodo = await caller.problem.list({
+        source: "leetcode",
+        tag: "zz-test-array",
+        progress: "todo",
+        page: 1,
+        pageSize: 50,
+      });
+      expect(byTodo.total).toBe(1);
+      expect(byTodo.items[0].id).toBe("lc:zztest2");
+      expect(byTodo.items[0].ac).toBe(false);
     } finally {
       await cleanup();
     }
