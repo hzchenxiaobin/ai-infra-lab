@@ -729,6 +729,16 @@ export const judgeRunSchema = z.object({
 });
 export type JudgeRunInput = z.infer<typeof judgeRunSchema>;
 
+// ---------------------------------------------------------------------------
+// 白板写题（刷题板块「白板」页：自由 C++ 草稿纸，编译运行打印输出，无题目/用例上下文）
+// ---------------------------------------------------------------------------
+
+export const whiteboardRunSchema = z.object({
+  /** C++ 源码（g++ -std=c++17 -O2 编译后执行） */
+  source: z.string().min(1).max(64_000),
+});
+export type WhiteboardRunInput = z.infer<typeof whiteboardRunSchema>;
+
 export const searchQuerySchema = z.object({
   q: z.string().trim().min(1).max(200),
   type: contentTypeSchema.optional(),

@@ -11,6 +11,7 @@ import ProblemListsPage from "./pages/problems/ProblemListsPage";
 import ProblemListPage from "./pages/problems/ProblemListPage";
 import ContestPage from "./pages/problems/ContestPage";
 import ContestSessionPage from "./pages/problems/ContestSessionPage";
+import WhiteboardPage from "./pages/WhiteboardPage";
 import LoginPage from "./pages/auth/LoginPage";
 import RegisterPage from "./pages/auth/RegisterPage";
 import SearchPage from "./pages/SearchPage";
@@ -35,6 +36,7 @@ export default function App() {
             <Route path="problems/lists/:slug" element={<ProblemListPage />} />
             <Route path="problems/contest" element={<ContestPage />} />
             <Route path="problems/contest/:session" element={<ContestSessionPage />} />
+            <Route path="whiteboard" element={<WhiteboardPage />} />
             {/* 面试板块：组卷 / 题库 / 历史 / 复盘笔记 / 面试间 / 报告 / 评测 */}
             <Route path="start" element={<HomePage />} />
             <Route path="bank" element={<BankPage />} />

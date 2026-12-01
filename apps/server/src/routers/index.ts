@@ -11,6 +11,7 @@ import { progressRouter } from "./progress.js";
 import { questionRouter } from "./question.js";
 import { quotaRouter } from "./quota.js";
 import { searchRouter } from "./search.js";
+import { whiteboardRouter } from "./whiteboard.js";
 
 export const appRouter = router({
   health: healthRouter,
@@ -25,6 +26,7 @@ export const appRouter = router({
   learn: learnRouter,
   note: noteRouter,
   search: searchRouter,
+  whiteboard: whiteboardRouter,
 });
 
 export type AppRouter = typeof appRouter;
