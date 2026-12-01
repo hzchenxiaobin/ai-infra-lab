@@ -145,6 +145,35 @@ const lists = files
   }))
   .sort((a, b) => String(a.id).localeCompare(String(b.id)));
 
+// Hot 100 题单（lc:list:hot-100）：从 hot-interview.md §一「LeetCode 热题 HOT 100」
+// 区段派生，成员解析同 parseListProblemIds（站内题解链接 → 统一 ID，保序去重）。
+// 用途：算法面试题页（web/iOS problem.list/facets interview=true）的选题口径——
+// server 从 problem_lists 读该行成员（apps/server/src/routers/problem.ts），
+// 取代旧的 questions 表动态推导；正文链接指回汇总页（§一即首个分区）。
+{
+  const f = files.find((x) => x.existing.id === "lc:list:hot-interview");
+  const start = f ? f.body.indexOf("## 一、") : -1;
+  const end = f ? f.body.indexOf("\n## 二、") : -1;
+  const section = start >= 0 && end > start ? f.body.slice(start, end) : "";
+  const ids: string[] = [];
+  const seen = new Set<string>();
+  for (const m of section.matchAll(/\]\((solution\/[^)#\s]+\.md)\)/g)) {
+    const cls = classify(`problems-algo/${m[1]}`);
+    if (cls?.type === "problem" && !seen.has(cls.id)) {
+      seen.add(cls.id);
+      ids.push(cls.id);
+    }
+  }
+  lists.push({
+    id: "lc:list:hot-100",
+    title: "LeetCode 热题 HOT 100",
+    url: f?.cls.url ?? "",
+    problem_ids: ids,
+    contentHash: sha256(section),
+  });
+  lists.sort((a, b) => String(a.id).localeCompare(String(b.id)));
+}
+
 fs.mkdirSync(DIST_DIR, { recursive: true });
 const write = (name: string, data: unknown) => {
   const p = path.join(DIST_DIR, name);

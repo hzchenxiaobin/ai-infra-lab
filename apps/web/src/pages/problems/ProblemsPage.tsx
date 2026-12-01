@@ -28,10 +28,10 @@ const PARTITIONS = {
   algo: {
     label: "算法",
     title: "算法面试题",
-    eyebrow: "面试实战 · LeetCode 高频题库",
+    eyebrow: "面试实战 · LeetCode 热题 HOT 100",
     source: "leetcode" as const,
     interview: true,
-    desc: "面试题库中的 LeetCode 高频题，按题号浏览，标记刷题进度。",
+    desc: "LeetCode 热题 HOT 100（国内大厂面试出题的最大来源），按题号浏览，标记刷题进度。",
   },
 };
 

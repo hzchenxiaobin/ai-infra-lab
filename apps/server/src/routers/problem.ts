@@ -1,5 +1,5 @@
 import { TRPCError } from "@trpc/server";
-import { and, asc, eq, inArray, isNull, like, sql, type SQL } from "drizzle-orm";
+import { and, asc, eq, inArray, like, sql, type SQL } from "drizzle-orm";
 import {
   contestSessionParamSchema,
   problemFacetsSchema,
@@ -8,32 +8,24 @@ import {
   unifiedIdParamSchema,
 } from "@ailab/contracts";
 import { db } from "../db/client.js";
-import { contents, problemLists, problems, questions, userProgress } from "../db/schema.js";
+import { contents, problemLists, problems, userProgress } from "../db/schema.js";
 import { authedProcedure, router } from "../trpc.js";
 
 function jsonContains(column: SQL | unknown, value: string): SQL {
   return sql`JSON_CONTAINS(${column as SQL}, JSON_QUOTE(${value}))`;
 }
 
-/** 面试题库（共享 questions，category=leetcode）对应的题目统一 ID：从 source "LeetCode N" 解析为 lc:NNNN。
- *  按 id 而非 number 过滤：lc:lcof:N（剑指 Offer）与 lc:NNNN 会撞 number，但 id 不撞。 */
+/** 算法面试题库（LeetCode 热题 HOT 100）对应的题目统一 ID：读 problem_lists
+ *  lc:list:hot-100 行成员（content-kit 构建期从 hot-interview.md §一 派生，
+ *  见 content-kit sync.ts；成员为站内有题解的 Hot 100 题，保序）。
+ *  行缺失（未同步）或成员为空时返回空数组 → interviewCondition 永假。 */
 async function interviewProblemIds(): Promise<string[]> {
   const rows = await db
-    .select({ source: questions.source })
-    .from(questions)
-    .where(
-      and(
-        isNull(questions.userId),
-        eq(questions.category, "leetcode"),
-        eq(questions.stale, 0),
-      ),
-    );
-  const ids = new Set<string>();
-  for (const { source } of rows) {
-    const m = /^LeetCode (\d+)$/.exec(source);
-    if (m) ids.add(`lc:${m[1].padStart(4, "0")}`);
-  }
-  return [...ids];
+    .select({ problemIds: problemLists.problemIds })
+    .from(problemLists)
+    .where(eq(problemLists.id, "lc:list:hot-100"))
+    .limit(1);
+  return rows[0]?.problemIds ?? [];
 }
 
 /** interview 过滤条件：只保留面试题库子集；题库为空时返回永假条件（inArray 不接受空数组） */
@@ -43,7 +35,7 @@ async function interviewCondition(): Promise<SQL> {
 }
 
 /**
- * GPU 面试选题（leetcode 分区的 interview 过滤走 questions 表动态推导；
+ * GPU 面试选题（leetcode 分区的 interview 过滤走 problem_lists lc:list:hot-100；
  * GPU 没有对应的面试题↔题目映射列，这里静态维护，来源：
  * packages/content/problems-gpu/cuda-interview-notes.md §五 LeetGPU 对照表的高频+中频题，共 34 题）
  */
@@ -108,7 +100,7 @@ async function problemRowsByIds(ids: string[], userId: number) {
 
 export const problemRouter = router({
   /** 题目列表：难度 / 来源 / 评测方式 / 标签 / 知识点筛选，并联 user_progress 标记是否已 AC；
-   *  interview=true 时限制在面试题库（questions 表 leetcode 共享题）对应的题号子集内 */
+   *  interview=true 时限制在 Hot 100 题单（problem_lists lc:list:hot-100）成员子集内 */
   list: authedProcedure.input(problemFilterSchema).query(async ({ input, ctx }) => {
     const conditions: SQL[] = [eq(contents.status, "active")];
     if (input.difficulty) conditions.push(eq(problems.difficulty, input.difficulty));
