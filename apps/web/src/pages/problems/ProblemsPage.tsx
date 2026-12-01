@@ -125,7 +125,7 @@ export function ProblemsPage({ partition }: { partition: keyof typeof PARTITIONS
                 <Link to="/problems/contest" className="seg-item">
                   周赛
                 </Link>
-                <Link to="/whiteboard" className="seg-item">
+                <Link to="/whiteboard" className="seg-item" target="_blank">
                   白板
                 </Link>
               </div>

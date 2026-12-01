@@ -59,7 +59,7 @@ export default function WhiteboardPage() {
               onChange={(e) => setSource(e.target.value)}
               spellCheck={false}
               placeholder="在这里写任意 C++ 代码…"
-              className="input h-96 w-full resize-y font-mono text-xs leading-relaxed"
+              className="input h-[70vh] min-h-96 w-full resize-y font-mono text-xs leading-relaxed"
             />
           </Card>
 
