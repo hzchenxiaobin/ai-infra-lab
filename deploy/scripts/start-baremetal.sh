@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
-# 裸机部署（方案 A）启动脚本：mysqld → pm2(server) → nginx。
+# 裸机部署（方案 A）启动脚本：mysqld → pm2(server) → nginx → 公网隧道。
 # 适用无 systemd 的容器环境；机器重启/进程退出后执行本脚本拉起全栈。
+# 公网入口：跳板机 47.93.85.170:8080（其 nginx 转发到本隧道落点 127.0.0.1:18000，
+# 见跳板机 /etc/nginx/conf.d/learning-forward.conf；认证走 root 的 ssh 公钥）。
 set -euo pipefail
 
 export PATH=/opt/node22/bin:$PATH
@@ -30,6 +32,15 @@ if ! pgrep -x nginx >/dev/null; then
   nginx
 fi
 
-# 4. 探活
+# 4. 反向 SSH 隧道（autossh 守护：本机 :80 → 跳板机 127.0.0.1:18000）
+if ! pgrep -f "autossh.*-R 127.0.0.1:18000" >/dev/null; then
+  autossh -M 0 -f -N \
+    -o ServerAliveInterval=30 -o ServerAliveCountMax=3 \
+    -o ExitOnForwardFailure=yes -o StrictHostKeyChecking=accept-new \
+    -R 127.0.0.1:18000:127.0.0.1:80 root@47.93.85.170
+fi
+
+# 5. 探活
 sleep 2
 curl -fsS http://localhost/healthz && echo " <- 栈已就绪"
+curl -fsS -o /dev/null -w "公网入口 http://47.93.85.170:8080/healthz: %{http_code}\n" -m 10 http://47.93.85.170:8080/healthz
