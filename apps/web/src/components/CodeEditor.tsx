@@ -137,7 +137,7 @@ export function CodeEditor({ value, onChange, className = "" }: CodeEditorProps)
     <div className={`input relative overflow-hidden p-0 ${className}`}>
       <div className="absolute inset-0 flex">
         {/* 行号槽：与代码同字体/行高，纵向随 textarea 滚动平移 */}
-        <div className="w-10 shrink-0 overflow-hidden border-r border-line bg-page py-3 text-right font-mono text-[13px] leading-relaxed text-muted select-none">
+        <div className="w-10 shrink-0 overflow-hidden border-r border-line bg-surface py-3 text-right font-mono text-[13px] leading-relaxed text-muted select-none">
           <div ref={gutterRef}>
             {Array.from({ length: lineCount }, (_, i) => (
               <div key={i} className="pr-2">

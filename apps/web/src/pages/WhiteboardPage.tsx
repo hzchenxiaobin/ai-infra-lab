@@ -35,6 +35,17 @@ export default function WhiteboardPage() {
               <div className="flex items-center gap-3">
                 {running && <span className="text-xs text-muted">编译运行中…</span>}
                 {run.error && <span className="err-text text-xs">{run.error.message}</span>}
+                <Button
+                  variant="ghost"
+                  disabled={source === DEFAULT_SOURCE}
+                  title="清空当前代码并恢复模板"
+                  onClick={() => {
+                    setSource(DEFAULT_SOURCE);
+                    run.reset();
+                  }}
+                >
+                  清空
+                </Button>
                 <Button variant="ghost" onClick={() => setDrawOpen(true)}>
                   画图
                 </Button>
