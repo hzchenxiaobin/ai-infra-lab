@@ -739,6 +739,12 @@ export const whiteboardRunSchema = z.object({
 });
 export type WhiteboardRunInput = z.infer<typeof whiteboardRunSchema>;
 
+export const whiteboardFormatSchema = z.object({
+  /** C++ 源码（clang-format 归一化缩进/大括号/空格，不执行） */
+  source: z.string().min(1).max(64_000),
+});
+export type WhiteboardFormatInput = z.infer<typeof whiteboardFormatSchema>;
+
 export const searchQuerySchema = z.object({
   q: z.string().trim().min(1).max(200),
   type: contentTypeSchema.optional(),

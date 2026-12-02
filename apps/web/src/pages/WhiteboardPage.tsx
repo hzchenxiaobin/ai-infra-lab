@@ -18,6 +18,9 @@ export default function WhiteboardPage() {
   const [drawOpen, setDrawOpen] = useState(false);
   const [drawEnlarged, setDrawEnlarged] = useState(false);
   const run = useMutation(trpc.whiteboard.run.mutationOptions());
+  const format = useMutation(
+    trpc.whiteboard.format.mutationOptions({ onSuccess: (d) => setSource(d.formatted) }),
+  );
 
   const data = run.data;
   const running = run.isPending;
@@ -35,6 +38,14 @@ export default function WhiteboardPage() {
               <div className="flex items-center gap-3">
                 {running && <span className="text-xs text-muted">编译运行中…</span>}
                 {run.error && <span className="err-text text-xs">{run.error.message}</span>}
+                {format.error && <span className="err-text text-xs">{format.error.message}</span>}
+                <Button
+                  variant="ghost"
+                  disabled={format.isPending || source.trim() === ""}
+                  onClick={() => format.mutate({ source })}
+                >
+                  {format.isPending ? "格式化…" : "格式化"}
+                </Button>
                 <Button
                   variant="ghost"
                   disabled={source === DEFAULT_SOURCE}

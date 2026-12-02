@@ -54,6 +54,13 @@ run("whiteboard", () => {
     expect(r.stdout).toBe("");
   });
 
+  it("格式化：clang-format 归一化缩进/大括号/空格", async () => {
+    const r = await caller.whiteboard.format({ source: "int main(){if(1){cout<<1;}return 0;}" });
+    expect(r.formatted).toContain("int main() {");
+    expect(r.formatted).toContain("    cout << 1;");
+    expect(r.formatted).toContain("    return 0;");
+  });
+
   it("运行非零退出码与 stderr 透传", async () => {
     const r = await caller.whiteboard.run({
       source: `#include <iostream>\nint main() { std::cerr << "boom"; return 3; }`,

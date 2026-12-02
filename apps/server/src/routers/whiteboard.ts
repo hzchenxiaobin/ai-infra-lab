@@ -3,7 +3,7 @@ import { spawn } from "node:child_process";
 import { mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { whiteboardRunSchema } from "@ailab/contracts";
+import { whiteboardRunSchema, whiteboardFormatSchema } from "@ailab/contracts";
 import { authedProcedure, router } from "../trpc.js";
 
 // 白板写题：自由 C++ 草稿纸（编译 + 运行 + 打印输出），无题目/用例/队列上下文。
@@ -88,7 +88,57 @@ function exec(
   });
 }
 
+/** clang-format 风格：LLVM 基座 + 4 空格缩进；ColumnLimit 0 关闭重排（保留用户断行，只修缩进/大括号/空格） */
+const CLANG_FORMAT_STYLE = "{BasedOnStyle: LLVM, IndentWidth: 4, ColumnLimit: 0}";
+
+function runClangFormat(source: string): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const child = spawn("clang-format", ["--style", CLANG_FORMAT_STYLE], {
+      stdio: ["pipe", "pipe", "pipe"],
+    });
+    let out = "";
+    let err = "";
+    const timer = setTimeout(() => child.kill("SIGKILL"), 10_000);
+    child.stdout.setEncoding("utf8");
+    child.stdout.on("data", (c: string) => {
+      out += c;
+    });
+    child.stderr.setEncoding("utf8");
+    child.stderr.on("data", (c: string) => {
+      if (err.length < STDERR_LIMIT) err += c.slice(0, STDERR_LIMIT - err.length);
+    });
+    child.on("error", (e) => {
+      clearTimeout(timer);
+      reject(
+        new TRPCError({
+          code: "INTERNAL_SERVER_ERROR",
+          message: `宿主未安装 clang-format，格式化不可用（${String(e)}）`,
+        }),
+      );
+    });
+    child.on("close", (code) => {
+      clearTimeout(timer);
+      if (code === 0) resolve(out);
+      else
+        reject(
+          new TRPCError({
+            code: "INTERNAL_SERVER_ERROR",
+            message: err.trim() || `clang-format 退出码 ${code}`,
+          }),
+        );
+    });
+    child.stdin.end(source, "utf8");
+  });
+}
+
 export const whiteboardRouter = router({
+  /** 一键格式化：clang-format（4 空格缩进、贴行大括号、ColumnLimit 0 保留用户断行），
+   *  经 stdin/stdout 直传不落盘；不执行代码。宿主无 clang-format 时返回可读错误。 */
+  format: authedProcedure.input(whiteboardFormatSchema).mutation(async ({ input }) => {
+    const formatted = await runClangFormat(input.source);
+    return { formatted };
+  }),
+
   /** 编译并运行一段自由 C++：编译失败返回 compileError；成功返回 stdout / stderr / 退出码 / 耗时 */
   run: authedProcedure.input(whiteboardRunSchema).mutation(async ({ input }) => {
     if (inFlight >= MAX_IN_FLIGHT) {
