@@ -42,8 +42,10 @@ interface CodeEditorProps {
 export function CodeEditor({ value, onChange, className = "" }: CodeEditorProps) {
   const taRef = useRef<HTMLTextAreaElement>(null);
   const preRef = useRef<HTMLPreElement>(null);
+  const gutterRef = useRef<HTMLDivElement>(null);
 
   const tokens = useMemo(() => tokenizeCpp(value), [value]);
+  const lineCount = useMemo(() => value.split("\n").length, [value]);
 
   const syncScroll = () => {
     const ta = taRef.current;
@@ -51,6 +53,8 @@ export function CodeEditor({ value, onChange, className = "" }: CodeEditorProps)
     if (!ta || !pre) return;
     pre.scrollTop = ta.scrollTop;
     pre.scrollLeft = ta.scrollLeft;
+    // 行号槽纵向跟随（行高与代码行严格同字体同行高，translateY 即可对齐）
+    if (gutterRef.current) gutterRef.current.style.transform = `translateY(${-ta.scrollTop}px)`;
   };
 
   // 内容变化（长行折返/行数增减）后保持覆盖层视口同步
@@ -131,29 +135,43 @@ export function CodeEditor({ value, onChange, className = "" }: CodeEditorProps)
 
   return (
     <div className={`input relative overflow-hidden p-0 ${className}`}>
-      <pre
-        ref={preRef}
-        aria-hidden
-        className="pointer-events-none absolute inset-0 overflow-hidden whitespace-pre p-3 font-mono text-[13px] leading-relaxed text-ink"
-      >
-        {tokens.map((t, i) => (
-          <span key={i} className={KIND_CLASS[t.kind]}>
-            {t.text}
-          </span>
-        ))}
-        {"\n"}
-      </pre>
-      <textarea
-        ref={taRef}
-        value={value}
-        onChange={(e) => onChange(e.target.value)}
-        onScroll={syncScroll}
-        onKeyDown={onKeyDown}
-        spellCheck={false}
-        wrap="off"
-        aria-label="代码编辑器"
-        className="absolute inset-0 resize-none whitespace-pre bg-transparent p-3 font-mono text-[13px] leading-relaxed text-transparent caret-ink outline-none"
-      />
+      <div className="absolute inset-0 flex">
+        {/* 行号槽：与代码同字体/行高，纵向随 textarea 滚动平移 */}
+        <div className="w-10 shrink-0 overflow-hidden border-r border-line bg-page py-3 text-right font-mono text-[13px] leading-relaxed text-muted select-none">
+          <div ref={gutterRef}>
+            {Array.from({ length: lineCount }, (_, i) => (
+              <div key={i} className="pr-2">
+                {i + 1}
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="relative min-w-0 flex-1">
+          <pre
+            ref={preRef}
+            aria-hidden
+            className="pointer-events-none absolute inset-0 overflow-hidden whitespace-pre p-3 font-mono text-[13px] leading-relaxed text-ink"
+          >
+            {tokens.map((t, i) => (
+              <span key={i} className={KIND_CLASS[t.kind]}>
+                {t.text}
+              </span>
+            ))}
+            {"\n"}
+          </pre>
+          <textarea
+            ref={taRef}
+            value={value}
+            onChange={(e) => onChange(e.target.value)}
+            onScroll={syncScroll}
+            onKeyDown={onKeyDown}
+            spellCheck={false}
+            wrap="off"
+            aria-label="代码编辑器"
+            className="absolute inset-0 resize-none whitespace-pre bg-transparent p-3 font-mono text-[13px] leading-relaxed text-transparent caret-ink outline-none"
+          />
+        </div>
+      </div>
     </div>
   );
 }
