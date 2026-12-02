@@ -28,6 +28,8 @@ export default function App() {
         {/* 首页落地页 + 刷题/面试板块：独立壳（自带导航/页脚，GitHub 暗色 + 蓝强调，版式对齐 ai-infra-notes），沿用原首页的登录守卫 */}
         <Route element={<RequireAuth />}>
           <Route index element={<LandingPage />} />
+          {/* 白板写题：无壳裸页（写作型工具，不带导航/页脚），仅登录守卫 */}
+          <Route path="whiteboard" element={<WhiteboardPage />} />
           {/* 刷题/面试板块：与首页同款落地壳，导航高亮当前分区 */}
           <Route element={<LandingShell />}>
             <Route path="problems/gpu" element={<ProblemsPage partition="gpu" />} />
@@ -36,7 +38,6 @@ export default function App() {
             <Route path="problems/lists/:slug" element={<ProblemListPage />} />
             <Route path="problems/contest" element={<ContestPage />} />
             <Route path="problems/contest/:session" element={<ContestSessionPage />} />
-            <Route path="whiteboard" element={<WhiteboardPage />} />
             {/* 面试板块：组卷 / 题库 / 历史 / 复盘笔记 / 面试间 / 报告 / 评测 */}
             <Route path="start" element={<HomePage />} />
             <Route path="bank" element={<BankPage />} />

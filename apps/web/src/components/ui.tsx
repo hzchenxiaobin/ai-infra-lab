@@ -294,11 +294,14 @@ export function Modal({
   onClose,
   children,
   wide,
+  full,
 }: {
   title: string;
   onClose: () => void;
   children: ReactNode;
   wide?: boolean;
+  /** 全宽档（画板等大画布场景）：宽 min(96vw,1400px)、高 92vh */
+  full?: boolean;
 }) {
   return (
     <div
@@ -306,7 +309,9 @@ export function Modal({
       onClick={onClose}
     >
       <div
-        className={`max-h-[85vh] w-full animate-fade-up overflow-y-auto rounded-2xl border border-line bg-surface p-6 shadow-lift ${wide ? "max-w-2xl" : "max-w-md"}`}
+        className={`w-full animate-fade-up overflow-y-auto rounded-2xl border border-line bg-surface p-6 shadow-lift ${
+          full ? "max-h-[92vh] max-w-[min(96vw,1400px)]" : wide ? "max-h-[85vh] max-w-2xl" : "max-h-[85vh] max-w-md"
+        }`}
         onClick={(e) => e.stopPropagation()}
       >
         <div className="mb-4 flex items-center justify-between">
