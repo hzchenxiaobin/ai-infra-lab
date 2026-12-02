@@ -7,10 +7,11 @@ import { whiteboardRunSchema } from "@ailab/contracts";
 import { authedProcedure, router } from "../trpc.js";
 
 // 白板写题：自由 C++ 草稿纸（编译 + 运行 + 打印输出），无题目/用例/队列上下文。
-// 执行姿态与 server 内置 in-process worker（judge/worker.ts → judge-core 本机 exec）
-// 一致——宿主直跑：裸机/内网形态可用；Docker 形态的 server 镜像不含 g++，
-// spawn 失败时返回可读错误。限额与截断口径对齐 algo 评测（run.py）：
-// 编译 30s / 运行 8s / stdout 8KB / stderr 2KB / 编译错误 4KB。
+// 编译器 g++-13（-std=c++20，完整支持 concepts/ranges/coroutines；宿主经
+// ubuntu-toolchain-r/test PPA 安装）。执行姿态与 server 内置 in-process worker
+// （judge/worker.ts → judge-core 本机 exec）一致——宿主直跑：裸机/内网形态可用；
+// Docker 形态的 server 镜像不含编译器，spawn 失败时返回可读错误。限额与截断口径
+// 对齐 algo 评测（run.py）：编译 30s / 运行 8s / stdout 8KB / stderr 2KB / 编译错误 4KB。
 const COMPILE_TIMEOUT_MS = 30_000;
 const RUN_TIMEOUT_MS = 8_000;
 const STDOUT_LIMIT = 8 * 1024;
@@ -20,6 +21,25 @@ const COMPILE_ERROR_LIMIT = 4 * 1024;
 const MAX_IN_FLIGHT = 4;
 
 let inFlight = 0;
+
+/** 白板预置头（-include 注入，用户源码免写 include/using）：
+ *  常用 STL 头 + using namespace std，等价主流刷题模板。 */
+const PRELUDE = `#include <iostream>
+#include <vector>
+#include <string>
+#include <algorithm>
+#include <map>
+#include <unordered_map>
+#include <set>
+#include <queue>
+#include <stack>
+#include <deque>
+#include <cmath>
+#include <cstring>
+#include <utility>
+#include <functional>
+using namespace std;
+`;
 
 interface ExecResult {
   code: number | null;
@@ -80,12 +100,16 @@ export const whiteboardRouter = router({
       const dir = await mkdtemp(path.join(tmpdir(), "ailab-whiteboard-"));
       try {
         const src = path.join(dir, "main.cpp");
+        const prelude = path.join(dir, "prelude.hpp");
         const bin = path.join(dir, "main");
         await writeFile(src, input.source, "utf8");
+        await writeFile(prelude, PRELUDE, "utf8");
 
+        // -include 注入预置头：用户源码里看不到 include/using，同时编译错误行号
+        // 仍对应用户 main.cpp（预置头是独立文件，不改变用户源码行号）
         const compile = await exec(
-          "g++",
-          ["-std=c++17", "-O2", "-o", bin, src],
+          "g++-13",
+          ["-std=c++20", "-O2", "-include", prelude, "-o", bin, src],
           dir,
           COMPILE_TIMEOUT_MS,
           0,
@@ -94,7 +118,7 @@ export const whiteboardRouter = router({
           return {
             ok: false as const,
             stage: "compile" as const,
-            compileError: "宿主未安装 g++（当前部署形态不支持白板写题）",
+            compileError: "宿主未安装 g++-13（当前部署形态不支持白板写题）",
             stdout: "",
             stderr: "",
             exitCode: null,

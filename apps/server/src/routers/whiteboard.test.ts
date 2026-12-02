@@ -20,15 +20,29 @@ const TEST_USER = 987_654_321;
 run("whiteboard", () => {
   const caller = appRouter.createCaller({ userId: TEST_USER });
 
-  it("hello world：编译运行并返回 stdout", async () => {
+  it("hello world：编译运行并返回 stdout（预置头注入：免 include/using）", async () => {
     const r = await caller.whiteboard.run({
-      source: `#include <iostream>\nint main() { std::cout << "hello, whiteboard" << std::endl; return 0; }`,
+      source: `int main() { cout << "hello, whiteboard" << endl; return 0; }`,
     });
     expect(r.ok).toBe(true);
     expect(r.stage).toBe("run");
     expect(r.stdout).toBe("hello, whiteboard\n");
     expect(r.exitCode).toBe(0);
     expect(r.timedOut).toBe(false);
+  });
+
+  it("用户自带 include 与预置头共存", async () => {
+    const r = await caller.whiteboard.run({
+      source: `#include <iostream>\n#include <vector>\nusing namespace std;\nint main() { vector<int> v{1, 2}; cout << v.size() << endl; }`,
+    });
+    expect(r.ok).toBe(true);
+    expect(r.stdout).toBe("2\n");
+  });
+
+  it("编译错误行号对应用户源码（预置头不改行号）", async () => {
+    const r = await caller.whiteboard.run({ source: "int main() {\n  bad syntax\n}" });
+    expect(r.ok).toBe(false);
+    expect(r.compileError).toContain("main.cpp:2:");
   });
 
   it("编译错误：返回 stage=compile 与截断后的编译错误信息", async () => {

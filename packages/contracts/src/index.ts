@@ -734,7 +734,7 @@ export type JudgeRunInput = z.infer<typeof judgeRunSchema>;
 // ---------------------------------------------------------------------------
 
 export const whiteboardRunSchema = z.object({
-  /** C++ 源码（g++ -std=c++17 -O2 编译后执行） */
+  /** C++ 源码（g++-13 -std=c++20 -O2 编译；常用 STL 头与 using namespace std 经 -include 预置） */
   source: z.string().min(1).max(64_000),
 });
 export type WhiteboardRunInput = z.infer<typeof whiteboardRunSchema>;

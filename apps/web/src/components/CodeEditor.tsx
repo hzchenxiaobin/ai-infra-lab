@@ -134,7 +134,7 @@ export function CodeEditor({ value, onChange, className = "" }: CodeEditorProps)
       <pre
         ref={preRef}
         aria-hidden
-        className="pointer-events-none absolute inset-0 overflow-hidden whitespace-pre p-3 font-mono text-sm leading-relaxed text-ink"
+        className="pointer-events-none absolute inset-0 overflow-hidden whitespace-pre p-3 font-mono text-[13px] leading-relaxed text-ink"
       >
         {tokens.map((t, i) => (
           <span key={i} className={KIND_CLASS[t.kind]}>
@@ -152,7 +152,7 @@ export function CodeEditor({ value, onChange, className = "" }: CodeEditorProps)
         spellCheck={false}
         wrap="off"
         aria-label="代码编辑器"
-        className="absolute inset-0 resize-none whitespace-pre bg-transparent p-3 font-mono text-sm leading-relaxed text-transparent caret-ink outline-none"
+        className="absolute inset-0 resize-none whitespace-pre bg-transparent p-3 font-mono text-[13px] leading-relaxed text-transparent caret-ink outline-none"
       />
     </div>
   );

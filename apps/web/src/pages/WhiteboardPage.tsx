@@ -7,10 +7,8 @@ import { DrawBoard } from "../components/DrawBoard";
 import "./landing.css";
 import "./interview.css";
 
-const DEFAULT_SOURCE = `#include <iostream>
-
-int main() {
-    std::cout << "hello, whiteboard" << std::endl;
+const DEFAULT_SOURCE = `int main() {
+    cout << "hello, whiteboard" << endl;
     return 0;
 }
 `;
@@ -28,7 +26,7 @@ export default function WhiteboardPage() {
     <div className="itv">
       <main className="landing-main">
         <p className="hero-subtitle text-center">
-          自由编写并运行 C++（g++ -std=c++17 -O2），即时查看打印输出
+          自由编写并运行 C++（g++-13 -std=c++20 -O2，常用头与 using namespace std 已预置），即时查看打印输出
         </p>
         <div className="mt-4 space-y-4">
           <Card>
@@ -45,7 +43,7 @@ export default function WhiteboardPage() {
                 </Button>
               </div>
             </div>
-            <CodeEditor value={source} onChange={setSource} className="h-[70vh] min-h-96" />
+            <CodeEditor value={source} onChange={setSource} className="h-[85vh] min-h-96" />
           </Card>
 
           {drawOpen && (
