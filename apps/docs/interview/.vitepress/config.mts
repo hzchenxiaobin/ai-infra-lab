@@ -1,12 +1,13 @@
-// cpp-interview 单页配置（GitHub Pages 部署，.github/workflows/pages-cpp-interview.yml）。
+// interview 面试题多页站配置（GitHub Pages 部署，.github/workflows/pages-interview.yml）。
 // - base /ai-infra-lab/：项目 Pages URL（https://hzchenxiaobin.github.io/ai-infra-lab/）
-// - 默认 VitePress 主题（learn 分区的自定义 theme/ 与本页无关）
+// - 页面清单见 scripts/sync-interview.mts（cpp/ → /cpp/、java/ → /java/），首页为其生成
+// - 默认 VitePress 主题（learn 分区的自定义 theme/ 与本站无关）
 // - 答案折叠：内容里 ::: details 容器由 VitePress 原生渲染为 <details>，默认收起、点击展开
 import { defineConfig } from "vitepress";
 
 export default defineConfig({
-  title: "C++ 面试题整理",
-  description: "面向校招/社招 C++ 后台与通用开发岗的面试题整理（含折叠答案）",
+  title: "面试题整理",
+  description: "C++ / Java 经典面试题整理（含折叠答案）",
   lang: "zh-CN",
   base: "/ai-infra-lab/",
   srcDir: "src",
@@ -26,6 +27,10 @@ export default defineConfig({
     lineNumbers: true,
   },
   themeConfig: {
+    nav: [
+      { text: "C++", link: "/cpp/" },
+      { text: "Java", link: "/java/" },
+    ],
     outline: { level: [2, 3], label: "本页目录" },
     search: { provider: "local" },
     darkModeSwitchLabel: "外观",
