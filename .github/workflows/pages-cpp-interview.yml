@@ -1,0 +1,66 @@
+# cpp-interview 单页部署到 GitHub Pages（https://hzchenxiaobin.github.io/ai-infra-lab/）。
+# 单文件触发：内容源 packages/content/learn/topics/cpp/cpp-interview-questions.md 或
+# 构建配置变更时重新构建发布；也支持 workflow_dispatch 手动触发。
+# 与 docs-build.yml（自建服务器三分区构建）互不影响。
+# 首次部署需仓库开启 Pages（Settings → Pages → Source: GitHub Actions）；
+# configure-pages 的 enablement 会在 actor 有权限时自动开启。
+name: pages-cpp-interview
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "packages/content/learn/topics/cpp/cpp-interview-questions.md"
+      - "apps/docs/cpp-interview/**"
+      - "apps/docs/scripts/sync-interview.mts"
+      - "apps/docs/package.json"
+      - "pnpm-lock.yaml"
+      - ".github/workflows/pages-cpp-interview.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "pnpm"
+
+      - name: pnpm install
+        run: pnpm install --frozen-lockfile
+
+      - name: build（vitepress 单页）
+        run: pnpm --filter @ailab/docs build:interview
+
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/docs/cpp-interview/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
